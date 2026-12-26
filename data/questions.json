@@ -1,0 +1,5095 @@
+{
+ "question_count": 323,
+ "questions": [
+  {
+   "id": "ch2-q01",
+   "type": "choice",
+   "tags": [
+    "变量",
+    "命名"
+   ],
+   "q": "下面哪个是合法的 Python 变量名？",
+   "options": [
+    "1message",
+    "message_1",
+    "message 1",
+    "message!"
+   ],
+   "answer": 1,
+   "explain": "变量名只能由字母、数字、下划线组成，不能以数字开头，也不能有空格或感叹号。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q02",
+   "type": "choice",
+   "tags": [
+    "字符串",
+    "方法"
+   ],
+   "q": "name = \"ada lovelace\"，那么 name.title() 的结果是？",
+   "options": [
+    "ada lovelace",
+    "Ada Lovelace",
+    "ADA LOVELACE",
+    "Ada lovelace"
+   ],
+   "answer": 1,
+   "explain": "title() 让每个单词的首字母大写。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q03",
+   "type": "choice",
+   "tags": [
+    "字符串",
+    "方法"
+   ],
+   "q": "把字符串里的字母全部变成小写，用哪个方法？",
+   "options": [
+    "lower()",
+    "lower",
+    "tolower()",
+    "small()"
+   ],
+   "answer": 0,
+   "explain": "lower() 全小写、upper() 全大写、title() 每个单词首字母大写。括号不能省。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q04",
+   "type": "choice",
+   "tags": [
+    "字符串",
+    "f-string"
+   ],
+   "q": "下面哪个是正确的 f-string 写法？（变量名是 name）",
+   "options": [
+    "f\"Hello, {name}!\"",
+    "\"Hello, {name}!\"",
+    "f\"Hello, name!\"",
+    "\"Hello, \" + name + \"!\""
+   ],
+   "answer": 0,
+   "explain": "f 开头，变量放在大括号里。第 4 个是字符串拼接，不是 f-string。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q05",
+   "type": "choice",
+   "tags": [
+    "字符串",
+    "空白"
+   ],
+   "q": "\"  hi  \".strip() 的结果是？",
+   "options": [
+    "\"hi\"",
+    "\"  hi\"",
+    "\"hi  \"",
+    "\"  hi  \""
+   ],
+   "answer": 0,
+   "explain": "strip() 去掉两头空白。lstrip 只去左边，rstrip 只去右边。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q06",
+   "type": "choice",
+   "tags": [
+    "数字",
+    "整除"
+   ],
+   "q": "7 // 2 的值是？",
+   "options": [
+    "3",
+    "3.5",
+    "4",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "// 是整除，结果是整数。7 / 2 才是 3.5。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q07",
+   "type": "choice",
+   "tags": [
+    "数字",
+    "浮点"
+   ],
+   "q": "print(5 / 2) 输出什么？",
+   "options": [
+    "2",
+    "2.5",
+    "3",
+    "2.0"
+   ],
+   "answer": 1,
+   "explain": "Python 3 里 / 的结果永远是 float。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q08",
+   "type": "choice",
+   "tags": [
+    "数字",
+    "乘方"
+   ],
+   "q": "2 ** 3 的值是？",
+   "options": [
+    "6",
+    "8",
+    "9",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "** 是乘方，2 ** 3 = 2×2×2 = 8。2 * 3 才是 6。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q09",
+   "type": "choice",
+   "tags": [
+    "注释"
+   ],
+   "q": "Python 里用哪个符号写注释？",
+   "options": [
+    "//",
+    "#",
+    "/* */",
+    "--"
+   ],
+   "answer": 1,
+   "explain": "# 后面的内容到行尾都会被忽略。//、/* */ 是别的语言的注释。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q10",
+   "type": "choice",
+   "tags": [
+    "字符串",
+    "运算"
+   ],
+   "q": "print(\"ab\" * 2) 输出什么？",
+   "options": [
+    "abab",
+    "ab ab",
+    "ab2",
+    "ab"
+   ],
+   "answer": 0,
+   "explain": "字符串 * 整数 表示重复。字符串 + 字符串 表示拼接。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q11",
+   "type": "choice",
+   "tags": [
+    "变量",
+    "常量"
+   ],
+   "q": "按 Python 的约定，常量应该怎么起名？",
+   "options": [
+    "max_connections",
+    "MAX_CONNECTIONS",
+    "MaxConnections",
+    "maxConnections"
+   ],
+   "answer": 1,
+   "explain": "常量习惯全部用大写字母（约定，不是强制）。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q12",
+   "type": "choice",
+   "tags": [
+    "变量",
+    "命名"
+   ],
+   "q": "变量名 Name 和 name 是同一个变量吗？",
+   "options": [
+    "是同一个",
+    "不是，Python 区分大小写",
+    "只在函数里区分",
+    "取决于有没有赋值"
+   ],
+   "answer": 1,
+   "explain": "Python 区分大小写：Name 和 name 是两个不同的变量。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-q13",
+   "type": "choice",
+   "tags": [
+    "变量"
+   ],
+   "q": "下面哪一行会报 NameError？",
+   "options": [
+    "mssage = \"hi\"",
+    "print(mssage)",
+    "print(\"hi\")",
+    "mssage = \"hi\"\nprint(mssage)"
+   ],
+   "answer": 1,
+   "explain": "print 里的 mssage 没有赋值过（拼错了），所以报 NameError: name 'mssage' is not defined。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o01",
+   "type": "output",
+   "tags": [
+    "字符串",
+    "拼接"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(\"Hello\" + \" \" + \"World\")",
+   "answer": "Hello World",
+   "explain": "+ 把三个字符串拼在一起。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o02",
+   "type": "output",
+   "tags": [
+    "字符串",
+    "方法"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "name = \"ada lovelace\"\nprint(name.title())",
+   "answer": "Ada Lovelace",
+   "explain": "title() 让每个单词的首字母大写。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o03",
+   "type": "output",
+   "tags": [
+    "字符串",
+    "f-string"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(f\"{2 + 3} apples\")",
+   "answer": "5 apples",
+   "explain": "f-string 的大括号里先算 2 + 3 = 5。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o04",
+   "type": "output",
+   "tags": [
+    "字符串",
+    "空白"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(\" Hi \".strip() + \"!\")",
+   "answer": "Hi!",
+   "explain": "strip() 去掉两头的空格，再拼接一个感叹号。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o05",
+   "type": "output",
+   "tags": [
+    "数字",
+    "浮点"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(7 / 2)",
+   "answer": "3.5",
+   "explain": "/ 的结果是 float。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o06",
+   "type": "output",
+   "tags": [
+    "数字",
+    "整除"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(7 // 2, 7 % 2)",
+   "answer": "3 1",
+   "explain": "// 得整数商 3，% 得余数 1。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o07",
+   "type": "output",
+   "tags": [
+    "变量",
+    "字符串"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "v = \"hi\"\nv = v.upper()\nprint(v)",
+   "answer": "HI",
+   "explain": "upper() 返回新字符串，再赋给 v。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o08",
+   "type": "output",
+   "tags": [
+    "字符串",
+    "removeprefix"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "url = \"https://x.com\"\nprint(url.removeprefix(\"https://\"))",
+   "answer": "x.com",
+   "explain": "去掉开头那段 https://。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o09",
+   "type": "output",
+   "tags": [
+    "字符串",
+    "转义"
+   ],
+   "q": "下面这段代码输出什么？（写结果时，中间是一个 Tab 符）",
+   "code": "print(\"a\\tb\")",
+   "answer": "a\tb",
+   "explain": "\\t 是制表符。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o10",
+   "type": "output",
+   "tags": [
+    "数字",
+    "运算"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(2 ** 3, 5 // 2, 5 / 2)",
+   "answer": "8 2 2.5",
+   "explain": "** 乘方、// 整除、/ 普通除法。print 用空格分隔多个值。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o11",
+   "type": "output",
+   "tags": [
+    "字符串",
+    "运算"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(\"Python\" * 2)",
+   "answer": "PythonPython",
+   "explain": "字符串重复两次。",
+   "ch": 2
+  },
+  {
+   "id": "ch2-o12",
+   "type": "output",
+   "tags": [
+    "变量"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "x, y = 1, 2\nx, y = y, x\nprint(x, y)",
+   "answer": "2 1",
+   "explain": "右边的值先算好，再一次性赋给左边的变量，所以交换成功。",
+   "ch": 2
+  },
+  {
+   "id": "ch3-q01",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "range"
+   ],
+   "q": "range(5) 产生的数是哪些？",
+   "options": [
+    "1, 2, 3, 4, 5",
+    "0, 1, 2, 3, 4",
+    "0, 1, 2, 3, 4, 5",
+    "1, 2, 3, 4"
+   ],
+   "answer": 1,
+   "explain": "range(n) 从 0 开始，到 n-1 结束，不包含 n。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q02",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "range"
+   ],
+   "q": "range(2, 6) 里包含 6 吗？",
+   "options": [
+    "包含",
+    "不包含",
+    "包含两次",
+    "取决于步长"
+   ],
+   "answer": 1,
+   "explain": "range(m, n) 是 m 到 n-1，不包含 n。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q03",
+   "type": "choice",
+   "tags": [
+    "输入输出",
+    "input"
+   ],
+   "q": "input() 返回的是什么类型？",
+   "options": [
+    "int",
+    "float",
+    "str",
+    "先输入什么都没有关系"
+   ],
+   "answer": 2,
+   "explain": "input() 永远返回字符串。要数字得用 int() 或 float() 转换。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q04",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "break"
+   ],
+   "q": "break 的作用是？",
+   "options": [
+    "跳过本次循环后面的代码，进入下一次",
+    "立刻结束整个循环",
+    "暂停程序一秒",
+    "退出整个程序"
+   ],
+   "answer": 1,
+   "explain": "break 结束整个循环；continue 只是跳过本次。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q05",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "continue"
+   ],
+   "q": "continue 的作用是？",
+   "options": [
+    "跳过本次循环剩下的代码，直接进入下一次",
+    "立刻结束整个循环",
+    "重新从头开始这个程序",
+    "跳出函数"
+   ],
+   "answer": 0,
+   "explain": "continue 跳过本次剩下的部分，进入下一次循环。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q06",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "range"
+   ],
+   "q": "for i in range(3): 的循环体执行几次？",
+   "options": [
+    "2 次",
+    "3 次",
+    "4 次",
+    "无限次"
+   ],
+   "answer": 1,
+   "explain": "i 依次取 0、1、2，共 3 次。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q07",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "死循环"
+   ],
+   "q": "程序陷入死循环，在终端里怎么让它停下来？",
+   "options": [
+    "按 Enter",
+    "按 Ctrl+C",
+    "等着它自己停",
+    "只能关掉电脑"
+   ],
+   "answer": 1,
+   "explain": "按 Ctrl+C 可以中断正在运行的程序。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q08",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "range"
+   ],
+   "q": "range(1, 10, 2) 产生的数是？",
+   "options": [
+    "1, 2, 3, …, 10",
+    "1, 3, 5, 7, 9",
+    "2, 4, 6, 8, 10",
+    "1, 4, 7, 10"
+   ],
+   "answer": 1,
+   "explain": "从 1 开始，每次加 2，到 10 之前停。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q09",
+   "type": "choice",
+   "tags": [
+    "变量",
+    "运算符"
+   ],
+   "q": "x += 1 等价于下面哪一句？",
+   "options": [
+    "x = x + 1",
+    "x = 1",
+    "x + 1 = x",
+    "x == 1"
+   ],
+   "answer": 0,
+   "explain": "+= 是复合赋值：x += 1 就是 x = x + 1。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q10",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "缩进"
+   ],
+   "q": "for 语句的循环体为什么要缩进？",
+   "options": [
+    "为了好看，可以随便",
+    "缩进表示这些代码属于这个循环",
+    "Python 要求每行都要缩进",
+    "缩进会加快运行速度"
+   ],
+   "answer": 1,
+   "explain": "Python 用缩进表示代码块，同一块的缩进必须一致。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q11",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "while"
+   ],
+   "q": "下面哪个说法对？",
+   "options": [
+    "while 循环至少要执行一次",
+    "for 循环里的变量不能在循环体里用",
+    "while 会在条件为真时一直循环",
+    "for 循环不能遍历字符串"
+   ],
+   "answer": 2,
+   "explain": "while 条件为真就一直循环。for 可以遍历字符串、列表、range 等。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-q12",
+   "type": "choice",
+   "tags": [
+    "循环",
+    "死循环"
+   ],
+   "q": "x = 1\nwhile x <= 5:\n    print(x)\n这段代码会怎样？",
+   "options": [
+    "打印 1 到 5 然后停",
+    "打印 1 无数次（死循环）",
+    "报语法错误",
+    "什么都不打印"
+   ],
+   "answer": 1,
+   "explain": "循环体里没有让 x 变大的语句，x 永远是 1，所以条件永远为真。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o01",
+   "type": "output",
+   "tags": [
+    "循环",
+    "range"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for i in range(3):\n    print(i)",
+   "answer": "0\n1\n2",
+   "explain": "i 依次取 0、1、2，每个 print 各占一行。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o02",
+   "type": "output",
+   "tags": [
+    "循环",
+    "range"
+   ],
+   "q": "下面这段代码输出什么？（注意 end 参数）",
+   "code": "for i in range(1, 6, 2):\n    print(i, end=\" \")",
+   "answer": "1 3 5 ",
+   "explain": "步长 2：1、3、5；end=\" \" 让三个数字用空格隔开不换行。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o03",
+   "type": "output",
+   "tags": [
+    "循环",
+    "求和"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "s = 0\nfor i in range(1, 11):\n    s += i\nprint(s)",
+   "answer": "55",
+   "explain": "1 加到 10 等于 55。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o04",
+   "type": "output",
+   "tags": [
+    "循环",
+    "break",
+    "continue"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "n = 0\nwhile True:\n    if n > 5:\n        break\n    n += 1\n    if n % 2 == 0:\n        continue\n    print(n)",
+   "answer": "1\n3\n5",
+   "explain": "偶数被 continue 跳过，到 n 变成 6 后下一轮 n > 5 成立，break。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o05",
+   "type": "output",
+   "tags": [
+    "循环",
+    "嵌套循环"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for i in range(2):\n    for j in range(3):\n        print(i, j)",
+   "answer": "0 0\n0 1\n0 2\n1 0\n1 1\n1 2",
+   "explain": "外层 i 每取一个值，内层 j 都要把 0、1、2 走一遍。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o06",
+   "type": "output",
+   "tags": [
+    "循环",
+    "字符串"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for ch in \"ab\":\n    print(ch * 2)",
+   "answer": "aa\nbb",
+   "explain": "遍历字符串，每个字符重复两次再打印。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o07",
+   "type": "output",
+   "tags": [
+    "循环",
+    "while"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "i = 1\ns = 0\nwhile i <= 4:\n    s += i\n    i += 1\nprint(s)",
+   "answer": "10",
+   "explain": "1+2+3+4 = 10。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o08",
+   "type": "output",
+   "tags": [
+    "循环",
+    "range"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for i in range(3):\n    print(i, end=\"\")",
+   "answer": "012",
+   "explain": "end=\"\" 完全不换行，三个数字连在一起。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o09",
+   "type": "output",
+   "tags": [
+    "循环",
+    "continue",
+    "求和"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "total = 0\nfor i in range(1, 6):\n    if i % 2 == 0:\n        continue\n    total += i\nprint(total)",
+   "answer": "9",
+   "explain": "偶数跳过，1 + 3 + 5 = 9。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o10",
+   "type": "output",
+   "tags": [
+    "循环",
+    "while"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "i = 0\nwhile i < 3:\n    print(\"hi\")\n    i += 1",
+   "answer": "hi\nhi\nhi",
+   "explain": "i 从 0 到 2，一共打印三次。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o11",
+   "type": "output",
+   "tags": [
+    "循环",
+    "range"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(list(range(1, 5)))",
+   "answer": "[1, 2, 3, 4]",
+   "explain": "list() 把 range 变成列表。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o12",
+   "type": "output",
+   "tags": [
+    "循环",
+    "break"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for i in range(1, 10):\n    if i == 4:\n        break\n    print(i, end=\" \")",
+   "answer": "1 2 3 ",
+   "explain": "i 等于 4 时 break，之后的 4~9 都不打印。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o13",
+   "type": "output",
+   "tags": [
+    "循环",
+    "嵌套循环"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for i in range(1, 4):\n    print(\"*\" * i)",
+   "answer": "*\n**\n***",
+   "explain": "字符串 * i 重复 i 次。",
+   "ch": 3
+  },
+  {
+   "id": "ch3-o14",
+   "type": "output",
+   "tags": [
+    "循环",
+    "取余"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for i in range(1, 6):\n    if i % 2 == 0:\n        print(i, \"偶\")",
+   "answer": "2 偶\n4 偶",
+   "explain": "只有偶数会进入 if。",
+   "ch": 3
+  },
+  {
+   "id": "ch4-q01",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "比较"
+   ],
+   "q": "判断两个值是否相等，应该用哪个运算符？",
+   "options": [
+    "=",
+    "==",
+    "!=",
+    "<>"
+   ],
+   "answer": 1,
+   "explain": "= 是赋值，== 才是比较。!= 是“不相等”。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q02",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "语法"
+   ],
+   "q": "if 语句那一行的末尾必须有什么？",
+   "options": [
+    "分号 ;",
+    "冒号 :",
+    "左括号 (",
+    "什么都没要求"
+   ],
+   "answer": 1,
+   "explain": "if / for / while / def 的行末都要有冒号。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q03",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "elif"
+   ],
+   "q": "elif 是什么意思？",
+   "options": [
+    "else if，前面条件都不成立时再判断这个条件",
+    "循环继续",
+    "定义函数",
+    "退出程序"
+   ],
+   "answer": 0,
+   "explain": "elif = else if，是“否则如果”。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q04",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "逻辑运算"
+   ],
+   "q": "A and B 什么时候为 True？",
+   "options": [
+    "A 为真或 B 为真",
+    "A 和 B 都为真",
+    "A 为真或 B 为假",
+    "永远是 True"
+   ],
+   "answer": 1,
+   "explain": "and 两边都真才真；or 一边真就真。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q05",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "逻辑运算"
+   ],
+   "q": "not True 的结果是？",
+   "options": [
+    "True",
+    "False",
+    "0",
+    "报错"
+   ],
+   "answer": 1,
+   "explain": "not 取反：not True 是 False。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q06",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "in"
+   ],
+   "q": "'mushrooms' in ['mushrooms', 'onions'] 的结果是？",
+   "options": [
+    "True",
+    "False",
+    "报错",
+    "None"
+   ],
+   "answer": 0,
+   "explain": "in 判断在不在里面，这里在里面。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q07",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "列表"
+   ],
+   "q": "列表是空的（[]），if 列表: 里的代码会执行吗？",
+   "options": [
+    "会",
+    "不会，空列表是假",
+    "会两次",
+    "取决于列表里有没有数字"
+   ],
+   "answer": 1,
+   "explain": "空列表、空字符串、0 都是假。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q08",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "elif"
+   ],
+   "q": "多个并列的 if 和 if/elif 的区别是？",
+   "options": [
+    "完全一样",
+    "多个 if 每个条件都会判断；if/elif 只要有一个成立就跳过后面",
+    "if/elif 判断更快所以结果总是不同",
+    "多个 if 只能写两个"
+   ],
+   "answer": 1,
+   "explain": "elif 是一条链，命中一个就结束；多个 if 是各自独立的判断。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q09",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "字符串"
+   ],
+   "q": "\"Audi\" == \"audi\" 的结果是？",
+   "options": [
+    "True",
+    "False",
+    "报错",
+    "取决于系统"
+   ],
+   "answer": 1,
+   "explain": "字符串比较区分大小写。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q10",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "in"
+   ],
+   "q": "'pepperoni' not in ['mushrooms', 'onions'] 的结果是？",
+   "options": [
+    "True",
+    "False",
+    "报错",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "pepperoni 确实不在列表里，所以 not in 为 True。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q11",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "算术"
+   ],
+   "q": "x % 2 == 0 这个条件表示 x 是？",
+   "options": [
+    "奇数",
+    "偶数",
+    "负数",
+    "正数"
+   ],
+   "answer": 1,
+   "explain": "除以 2 的余数为 0，说明是偶数。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-q12",
+   "type": "choice",
+   "tags": [
+    "条件",
+    "语法"
+   ],
+   "q": "下面哪个写法会出问题？",
+   "options": [
+    "if x == 5:\n    print(1)",
+    "if x = 5:\n    print(1)",
+    "if x != 5:\n    print(1)",
+    "if x > 5:\n    print(1)"
+   ],
+   "answer": 1,
+   "explain": "= 是赋值不是比较，判断相等要写 ==。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o01",
+   "type": "output",
+   "tags": [
+    "条件",
+    "分支"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "age = 17\nif age >= 18:\n    print(\"adult\")\nelse:\n    print(\"young\")",
+   "answer": "young",
+   "explain": "17 不满足 >= 18，走 else。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o02",
+   "type": "output",
+   "tags": [
+    "条件",
+    "分支"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "age = 25\nif age < 4:\n    print(\"$0\")\nelif age < 18:\n    print(\"$25\")\nelse:\n    print(\"$40\")",
+   "answer": "$40",
+   "explain": "25 不小于 4 也不小于 18，走 else。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o03",
+   "type": "output",
+   "tags": [
+    "条件",
+    "循环"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for car in [\"audi\", \"bmw\"]:\n    if car == \"bmw\":\n        print(car.upper())\n    else:\n        print(car.title())",
+   "answer": "Audi\nBMW",
+   "explain": "只有 bmw 走 if 分支。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o04",
+   "type": "output",
+   "tags": [
+    "条件",
+    "逻辑运算"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "x = 10\nprint(x > 5 and x < 20)",
+   "answer": "True",
+   "explain": "两个条件都成立。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o05",
+   "type": "output",
+   "tags": [
+    "条件",
+    "in"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(\"pepperoni\" in [\"mushrooms\", \"onions\"])",
+   "answer": "False",
+   "explain": "不在列表里。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o06",
+   "type": "output",
+   "tags": [
+    "条件",
+    "真假值"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "if 5:\n    print(\"yes\")",
+   "answer": "yes",
+   "explain": "非 0 数字为真。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o07",
+   "type": "output",
+   "tags": [
+    "条件",
+    "分支",
+    "算术"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "x = 3\nif x % 2 == 0:\n    print(\"even\")\nelse:\n    print(\"odd\")",
+   "answer": "odd",
+   "explain": "3 % 2 = 1，不等于 0。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o08",
+   "type": "output",
+   "tags": [
+    "条件",
+    "elif"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "score = 85\nif score >= 90:\n    print(\"A\")\nelif score >= 80:\n    print(\"B\")\nelif score >= 70:\n    print(\"C\")\nelse:\n    print(\"D\")",
+   "answer": "B",
+   "explain": "85 不满足 >=90，满足 >=80，命中 elif 后就跳过后面的。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o09",
+   "type": "output",
+   "tags": [
+    "条件",
+    "列表"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "words = []\nif words:\n    print(\"has\")\nelse:\n    print(\"empty\")",
+   "answer": "empty",
+   "explain": "空列表是假。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o10",
+   "type": "output",
+   "tags": [
+    "条件",
+    "逻辑运算"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a, b = 3, 5\nprint(a < b or a > b)\nprint(a < b and a > b)",
+   "answer": "True\nFalse",
+   "explain": "or 一边真就真；and 要两边都真。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o11",
+   "type": "output",
+   "tags": [
+    "条件",
+    "in",
+    "循环"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for t in [\"mushrooms\", \"extra cheese\"]:\n    if \"mushrooms\" in t:\n        print(\"找到蘑菇\")",
+   "answer": "找到蘑菇",
+   "explain": "只有第一个字符串里包含 mushrooms。",
+   "ch": 4
+  },
+  {
+   "id": "ch4-o12",
+   "type": "output",
+   "tags": [
+    "条件",
+    "真假值"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(bool(0), bool(\"\"), bool([]), bool(\"abc\"))",
+   "answer": "False False False True",
+   "explain": "0、空串、空列表都是假，非空字符串是真。",
+   "ch": 4
+  },
+  {
+   "id": "ch5-q01",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "语法"
+   ],
+   "q": "Python 里定义列表用哪对符号？",
+   "options": [
+    "( )",
+    "[ ]",
+    "{ }",
+    "< >"
+   ],
+   "answer": 1,
+   "explain": "列表用方括号 [ ]；元组用圆括号 ( )；字典和集合用花括号 { }。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q02",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "下标"
+   ],
+   "q": "列表 [10, 20, 30] 的第一个元素下标是？",
+   "options": [
+    "1",
+    "0",
+    "-0",
+    "取决于列表长度"
+   ],
+   "answer": 1,
+   "explain": "下标从 0 开始。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q03",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "len"
+   ],
+   "q": "len([1, 2, 3]) 的值是？",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "len() 返回列表里元素的个数。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q04",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "下标"
+   ],
+   "q": "列表的最后一个元素用哪个下标取？",
+   "options": [
+    "-1",
+    "0",
+    "len(列表)",
+    "最后一个下标写得写 len(列表)"
+   ],
+   "answer": 0,
+   "explain": "负下标从末尾数，-1 是最后一个。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q05",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "方法"
+   ],
+   "q": "append(x) 把元素加在哪里？",
+   "options": [
+    "列表开头",
+    "列表末尾",
+    "随机位置",
+    "按大小排好"
+   ],
+   "answer": 1,
+   "explain": "append 加在末尾；insert(i, x) 才是指定位置。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q06",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "方法"
+   ],
+   "q": "bikes.insert(0, \"giant\") 的作用是？",
+   "options": [
+    "把 giant 加在最后",
+    "把 giant 插在最前面（下标 0 的位置）",
+    "删掉下标 0 的元素",
+    "把下标 0 改成 giant"
+   ],
+   "answer": 1,
+   "explain": "insert(索引, 值)：在指定位置插入，原本那个位置及后面的都往后挪。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q07",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "方法"
+   ],
+   "q": "bikes.pop() 不带参数时做什么？",
+   "options": [
+    "删除第一个元素并返回它",
+    "删除最后一个元素并返回它",
+    "只看不删",
+    "删除整个列表"
+   ],
+   "answer": 1,
+   "explain": "pop() 默认删最后一个并返回；pop(0) 删第一个。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q08",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "删除"
+   ],
+   "q": "del a[0] 的作用是？",
+   "options": [
+    "删掉整个列表 a",
+    "删掉下标 0 的元素",
+    "把 a[0] 设为 0",
+    "清空列表"
+   ],
+   "answer": 1,
+   "explain": "del 按位置删一个元素。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q09",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "排序"
+   ],
+   "q": "a = [3, 1, 2]; a.sort() 之后 a 变成？",
+   "options": [
+    "[3, 1, 2]",
+    "[1, 2, 3]",
+    "None",
+    "[3, 2, 1]"
+   ],
+   "answer": 1,
+   "explain": "sort() 原地升序排序。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q10",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "排序"
+   ],
+   "q": "sort() 和 sorted() 的区别是？",
+   "options": [
+    "完全一样",
+    "sort() 原地修改列表，sorted() 返回排好序的新列表",
+    "sorted() 只能排数字",
+    "sort() 只能排字符串"
+   ],
+   "answer": 1,
+   "explain": "a.sort() 直接改 a（返回 None）；sorted(a) 返回新列表，a 不变。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q11",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "切片"
+   ],
+   "q": "a = [0, 1, 2, 3, 4]，a[1:3] 得到什么？",
+   "options": [
+    "[1, 2, 3]",
+    "[1, 2]",
+    "[0, 1, 2]",
+    "[2, 3]"
+   ],
+   "answer": 1,
+   "explain": "切片是左闭右开：[起始:结束) 不包含结束下标。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q12",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "复制"
+   ],
+   "q": "b = a 和 b = a[:] 的区别是？",
+   "options": [
+    "一样",
+    "b = a 两个名字指向同一个列表；b = a[:] 是另一个新列表",
+    "b = a[:] 会报错",
+    "b = a 只能用在数字列表上"
+   ],
+   "answer": 1,
+   "explain": "b = a 共享同一个列表；a[:]（或 a.copy()）才是复制。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q13",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "列表生成式"
+   ],
+   "q": "[x * 2 for x in range(3)] 的结果是？",
+   "options": [
+    "[0, 2, 4]",
+    "[2, 4, 6]",
+    "[0, 1, 2]",
+    "[0, 2, 4, 6]"
+   ],
+   "answer": 0,
+   "explain": "x 取 0、1、2，分别乘 2 得 0、2、4。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-q14",
+   "type": "choice",
+   "tags": [
+    "列表",
+    "遍历"
+   ],
+   "q": "for i in range(len(a)): 和 for x in a: 的区别是？",
+   "options": [
+    "前者拿到下标 i，后者直接拿到元素",
+    "完全一样",
+    "后者会报错",
+    "前者只遍历一半"
+   ],
+   "answer": 0,
+   "explain": "要改元素或需要下标时用 range(len(a))；只需要读元素时 for x in a 更自然。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o01",
+   "type": "output",
+   "tags": [
+    "列表",
+    "排序"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [3, 1, 2]\na.sort()\nprint(a)",
+   "answer": "[1, 2, 3]",
+   "explain": "sort() 原地升序排序。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o02",
+   "type": "output",
+   "tags": [
+    "列表",
+    "下标"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [1, 2, 3]\nprint(a[-1])",
+   "answer": "3",
+   "explain": "a[-1] 是最后一个元素。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o03",
+   "type": "output",
+   "tags": [
+    "列表",
+    "方法"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [\"a\", \"b\"]\na.append(\"c\")\nprint(a)",
+   "answer": "['a', 'b', 'c']",
+   "explain": "append 加到末尾；print 列表会带方括号和引号。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o04",
+   "type": "output",
+   "tags": [
+    "列表",
+    "方法"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [1, 2, 3]\na.pop(0)\nprint(a)",
+   "answer": "[2, 3]",
+   "explain": "pop(0) 删掉第一个元素。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o05",
+   "type": "output",
+   "tags": [
+    "列表",
+    "列表生成式"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print([x * x for x in range(4)])",
+   "answer": "[0, 1, 4, 9]",
+   "explain": "0²、1²、2²、3²。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o06",
+   "type": "output",
+   "tags": [
+    "列表",
+    "切片"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [1, 2, 3, 4]\nprint(a[1:3])",
+   "answer": "[2, 3]",
+   "explain": "下标 1 和 2，不含 3。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o07",
+   "type": "output",
+   "tags": [
+    "列表",
+    "len"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(len([1, 2, 3]))",
+   "answer": "3",
+   "explain": "len 返回元素个数。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o08",
+   "type": "output",
+   "tags": [
+    "列表",
+    "统计"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [5, 2, 8]\nprint(max(a), min(a), sum(a))",
+   "answer": "8 2 15",
+   "explain": "max() 最大、min() 最小、sum() 求和。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o09",
+   "type": "output",
+   "tags": [
+    "列表",
+    "复制"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+   "answer": "[1, 2, 3]",
+   "explain": "b = a 后两个名字指向同一个列表，所以 a 也变了。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o10",
+   "type": "output",
+   "tags": [
+    "列表",
+    "复制"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [1, 2]\nb = a[:]\nb.append(3)\nprint(a)",
+   "answer": "[1, 2]",
+   "explain": "a[:] 是复制，改 b 不影响 a。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o11",
+   "type": "output",
+   "tags": [
+    "列表",
+    "range"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(list(range(3)))",
+   "answer": "[0, 1, 2]",
+   "explain": "range(3) 转成列表是 0、1、2。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o12",
+   "type": "output",
+   "tags": [
+    "列表",
+    "删除"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [1, 2, 3]\ndel a[0]\nprint(a)",
+   "answer": "[2, 3]",
+   "explain": "del 按位置删除。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o13",
+   "type": "output",
+   "tags": [
+    "列表",
+    "遍历",
+    "循环"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for i in range(len([10, 20, 30])):\n    print(i, end=\"\")",
+   "answer": "012",
+   "explain": "len 是 3，i 取 0、1、2。",
+   "ch": 5
+  },
+  {
+   "id": "ch5-o14",
+   "type": "output",
+   "tags": [
+    "列表",
+    "切片"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = [0, 1, 2, 3, 4, 5]\nprint(a[::2])",
+   "answer": "[0, 2, 4]",
+   "explain": "步长 2：隔一个取一个。",
+   "ch": 5
+  },
+  {
+   "id": "ch6-q01",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "语法"
+   ],
+   "q": "Python 里定义元组用哪对符号？",
+   "options": [
+    "( )",
+    "[ ]",
+    "{ }",
+    "< >"
+   ],
+   "answer": 0,
+   "explain": "元组用圆括号 ( )；列表用方括号 [ ]；字典和集合用花括号 { }。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q02",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "单元素"
+   ],
+   "q": "下面哪一句定义的是单元素元组？",
+   "options": [
+    "(\"a\")",
+    "(\"a\",)",
+    "[\"a\"]",
+    "{\"a\"}"
+   ],
+   "answer": 1,
+   "explain": "只有 1 个元素时，后面的逗号不能省：(\"a\",) 才是元组；(\"a\") 只是字符串。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q03",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "不可变"
+   ],
+   "q": "关于元组，下面说法正确的是？",
+   "options": [
+    "元组里的元素可以随意修改",
+    "元组定义后不能增加、修改或删除元素",
+    "元组用方括号定义",
+    "元组里不能存放数字"
+   ],
+   "answer": 1,
+   "explain": "元组是不可变的：定义好之后既不能增加元素，也不能修改元素。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q04",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "下标"
+   ],
+   "q": "t = (10, 20, 30)，t[-1] 的值是？",
+   "options": [
+    "10",
+    "20",
+    "30",
+    "报错"
+   ],
+   "answer": 2,
+   "explain": "负下标从末尾数，-1 是最后一个元素 30。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q05",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "len"
+   ],
+   "q": "len((1, 2, 3)) 的值是？",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "len() 返回元组里元素的个数，这里是 3。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q06",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "转换"
+   ],
+   "q": "tuple([1, 2, 3]) 的结果是？",
+   "options": [
+    "[1, 2, 3]",
+    "(1, 2, 3)",
+    "{1, 2, 3}",
+    "1, 2, 3"
+   ],
+   "answer": 1,
+   "explain": "tuple() 把列表转换成元组，结果用圆括号表示。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q07",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "转换"
+   ],
+   "q": "list((1, 2)) 的结果是？",
+   "options": [
+    "(1, 2)",
+    "[1, 2]",
+    "{1, 2}",
+    "报错"
+   ],
+   "answer": 1,
+   "explain": "list() 把元组转换成列表，结果用方括号表示。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q08",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "不可变"
+   ],
+   "q": "t = (1, 2, 3) 之后，下面哪一句会报错？",
+   "options": [
+    "print(t[0])",
+    "print(len(t))",
+    "t[0] = 5",
+    "t[1:]"
+   ],
+   "answer": 2,
+   "explain": "元组的元素不能被修改，所以对 t[0] 赋值会抛出 TypeError。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q09",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "切片"
+   ],
+   "q": "t = (1, 2, 3, 4)，t[1:3] 的结果是？",
+   "options": [
+    "(1, 2)",
+    "(2, 3)",
+    "(2, 3, 4)",
+    "[2, 3]"
+   ],
+   "answer": 1,
+   "explain": "切片左闭右开，[1:3) 取下标 1、2，结果是元组 (2, 3)。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-q10",
+   "type": "choice",
+   "tags": [
+    "元组",
+    "方法"
+   ],
+   "q": "t = (1, 2, 2, 3)，t.count(2) 的值是？",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "count(值) 数这个值在元组里出现了几次，2 出现了两次。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-o01",
+   "type": "output",
+   "tags": [
+    "元组",
+    "下标"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "t = (1, 2, 3)\nprint(t[0], t[-1])",
+   "answer": "1 3",
+   "explain": "t[0] 是第一个元素 1，t[-1] 是最后一个元素 3。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-o02",
+   "type": "output",
+   "tags": [
+    "元组",
+    "连接"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "t = (\"a\", \"b\")\nprint(t + (\"c\",))",
+   "answer": "('a', 'b', 'c')",
+   "explain": "元组用 + 拼接；(\"c\",) 是只含一个元素的元组，逗号不能少。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-o03",
+   "type": "output",
+   "tags": [
+    "元组",
+    "转换"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(tuple(\"abc\"))",
+   "answer": "('a', 'b', 'c')",
+   "explain": "tuple(字符串) 会把每个字符依次变成元组的元素。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-o04",
+   "type": "output",
+   "tags": [
+    "元组",
+    "转换"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(list((1, 2, 3)))",
+   "answer": "[1, 2, 3]",
+   "explain": "list() 把元组转换成列表。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-o05",
+   "type": "output",
+   "tags": [
+    "元组",
+    "解包"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a, b = (3, 5)\nprint(a + b)",
+   "answer": "8",
+   "explain": "元组解包：a 得到 3，b 得到 5，3 + 5 = 8。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-o06",
+   "type": "output",
+   "tags": [
+    "元组",
+    "方法"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "t = (1, 2, 2, 3)\nprint(len(t), t.count(2))",
+   "answer": "4 2",
+   "explain": "元组共有 4 个元素；元素 2 出现了两次。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-o07",
+   "type": "output",
+   "tags": [
+    "元组",
+    "单元素"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "x = (\"x\")\nprint(type(x).__name__)",
+   "answer": "str",
+   "explain": "没有逗号的 (\"x\") 只是加了括号的字符串，类型是 str，不是 tuple。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-o08",
+   "type": "output",
+   "tags": [
+    "元组",
+    "统计"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "t = (5, 2, 8)\nprint(max(t), min(t), sum(t))",
+   "answer": "8 2 15",
+   "explain": "max 最大 8、min 最小 2、sum 求和 15。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-f01",
+   "type": "fill",
+   "tags": [
+    "元组",
+    "单元素"
+   ],
+   "q": "把 ___ 补完整，定义一个只含元素 5 的元组。",
+   "code": "t = (5___)\nprint(t)\nprint(type(t).__name__)",
+   "answer": ",",
+   "out": "(5,)\ntuple",
+   "explain": "单元素元组必须在元素后面加逗号；少了逗号，t 就只是数字 5。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-f02",
+   "type": "fill",
+   "tags": [
+    "元组",
+    "转换"
+   ],
+   "q": "把 ___ 补完整，把列表转换成元组。",
+   "code": "t = ___([1, 2, 3])\nprint(t)",
+   "answer": "tuple",
+   "out": "(1, 2, 3)",
+   "explain": "tuple() 把列表转换成元组。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-f03",
+   "type": "fill",
+   "tags": [
+    "元组",
+    "转换"
+   ],
+   "q": "把 ___ 补完整，把元组转换成列表。",
+   "code": "a = ___((1, 2, 3))\nprint(a)",
+   "answer": "list",
+   "out": "[1, 2, 3]",
+   "explain": "list() 把元组转换成列表。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-f04",
+   "type": "fill",
+   "tags": [
+    "元组",
+    "方法"
+   ],
+   "q": "把 ___ 补完整，统计 \"a\" 在元组里出现了几次。",
+   "code": "t = (\"a\", \"b\", \"a\", \"a\")\nprint(t.___(\"a\"))",
+   "answer": "count",
+   "out": "3",
+   "explain": "count(值) 返回该值在元组中出现的次数，\"a\" 出现了 3 次。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-f05",
+   "type": "fill",
+   "tags": [
+    "字符串",
+    "split"
+   ],
+   "q": "把 ___ 补完整，把字符串按空格拆成列表。",
+   "code": "s = \"red green blue\"\nprint(s.___())",
+   "answer": "split",
+   "out": "['red', 'green', 'blue']",
+   "explain": "split() 不写分隔符时默认按空白拆分字符串，返回列表。",
+   "ch": 6
+  },
+  {
+   "id": "ch6-f06",
+   "type": "fill",
+   "tags": [
+    "元组",
+    "解包"
+   ],
+   "q": "把 ___ 补完整，用解包取出元组里的两个数。",
+   "code": "point = (3, 4)\nx, ___ = point\nprint(x + y)",
+   "answer": "y",
+   "out": "7",
+   "explain": "解包让 x 得到 3、y 得到 4，x + y = 7。",
+   "ch": 6
+  },
+  {
+   "id": "ch7-q01",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "键值"
+   ],
+   "q": "字典里的一个条目（item）是由什么组成的？",
+   "options": [
+    "键和值成对出现，写成 键: 值",
+    "只有一个值",
+    "下标和值",
+    "键和下标"
+   ],
+   "answer": 0,
+   "explain": "字典里的每个条目都是 键: 值 这样的一对，键和值之间用冒号，条目之间用逗号。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q02",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "键"
+   ],
+   "q": "下面哪种类型可以当作字典的键？",
+   "options": [
+    "列表（list）",
+    "字典（dict）",
+    "字符串（str）",
+    "集合（set）"
+   ],
+   "answer": 2,
+   "explain": "键必须是不可变类型。字符串、数字、元组可以做键；列表、字典、集合是可变的，不能做键。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q03",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "键"
+   ],
+   "q": "关于字典的键，下面说法正确的是？",
+   "options": [
+    "键可以重复，两个条目都会保留",
+    "键不能重复，同一个键只保留一个条目；定义时写了重复的键，后写的值会覆盖先写的",
+    "只有字符串键可以不唯一",
+    "键重复时程序会直接报错"
+   ],
+   "answer": 1,
+   "explain": "字典的键是唯一的。写 {\"a\": 1, \"a\": 2} 不会报错，结果是 {\"a\": 2}。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q04",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "添加"
+   ],
+   "q": "d = {\"a\": 1}，执行 d[\"b\"] = 2 之后，d 是什么？",
+   "options": [
+    "报 KeyError",
+    "{'a': 1, 'b': 2}",
+    "{'b': 2}",
+    "仍然是 {'a': 1}"
+   ],
+   "answer": 1,
+   "explain": "键不存在时，d[键] = 值 是新增条目；键已存在时才是修改。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q05",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "KeyError"
+   ],
+   "q": "d = {\"a\": 1}，执行 print(d[\"x\"]) 会怎样？",
+   "options": [
+    "输出 None",
+    "输出 0",
+    "抛出 KeyError 异常",
+    "自动创建 d[\"x\"] 并输出"
+   ],
+   "answer": 2,
+   "explain": "用方括号取不存在的键会报 KeyError；想安全取值要用 d.get(\"x\")。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q06",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "get"
+   ],
+   "q": "d = {\"a\": 1}，d.get(\"x\") 的结果是？",
+   "options": [
+    "抛出 KeyError",
+    "None",
+    "0",
+    "空字符串"
+   ],
+   "answer": 1,
+   "explain": "get(键) 在键不存在时返回 None；d.get(\"x\", 0) 才会返回 0。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q07",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "pop"
+   ],
+   "q": "d = {\"a\": 1}，d.pop(\"x\", 0) 的结果是？",
+   "options": [
+    "抛出 KeyError",
+    "返回默认值 0",
+    "返回 None",
+    "删掉整个字典"
+   ],
+   "answer": 1,
+   "explain": "pop(键, 默认值)：键在就删除并返回它的值；键不在就返回给定的默认值，不报错。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q08",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "遍历"
+   ],
+   "q": "想同时拿到字典的键和值来遍历，推荐哪种写法？",
+   "options": [
+    "for k in d:",
+    "for k, v in d.items():",
+    "for v in d.values():",
+    "for i in range(len(d)):"
+   ],
+   "answer": 1,
+   "explain": "d.items() 返回所有 键-值 对，for k, v in d.items() 能同时取到键和值；values() 只有值，拿不到对应的键。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q09",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "合并"
+   ],
+   "q": "d.update(另一个字典) 的作用是？",
+   "options": [
+    "返回一个新的字典，d 不变",
+    "把另一个字典的条目加进 d，同名键被覆盖，d 被修改",
+    "删掉 d 中与另一个字典相同的键",
+    "清空 d"
+   ],
+   "answer": 1,
+   "explain": "update 在原有字典上扩充：d 变了，参数里的字典不变；同名键只保留一个（后加的覆盖先前的）。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q10",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "排序"
+   ],
+   "q": "d = {\"b\": 2, \"a\": 1}，sorted(d) 返回什么？",
+   "options": [
+    "按值排序的列表 [1, 2]",
+    "按键排序的列表 ['a', 'b']",
+    "排好序的字典 {'a': 1, 'b': 2}",
+    "会报错，因为字典不能排序"
+   ],
+   "answer": 1,
+   "explain": "sorted(字典) 遍历的是它的键，返回键排序后的列表；不会改原字典。sorted(d.items()) 才拿到成对的条目。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q11",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "删除"
+   ],
+   "q": "d.clear() 和 del d 的区别是？",
+   "options": [
+    "完全一样",
+    "clear() 把条目清空，字典还在（变成 {}）；del d 把字典对象删掉，之后不能再访问 d",
+    "clear() 会删掉整个字典",
+    "del d 只清空条目"
+   ],
+   "answer": 1,
+   "explain": "clear() 是清空内容，d 仍然存在；del d 是删除变量名 d，之后再访问 d 会报 NameError。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-q12",
+   "type": "choice",
+   "tags": [
+    "字典",
+    "popitem"
+   ],
+   "q": "d = {\"a\": 1, \"b\": 2}，在 Python 3.7 及以后，d.popitem() 删除并返回的是？",
+   "options": [
+    "第一个条目 ('a', 1)",
+    "最后一个条目 ('b', 2)",
+    "随机一个条目",
+    "None"
+   ],
+   "answer": 1,
+   "explain": "popitem() 以元组形式返回被删除的条目。旧版本说它“随机”，Python 3.7 起字典有序，popitem() 删的是最后一个条目。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o01",
+   "type": "output",
+   "tags": [
+    "字典",
+    "取值"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "d = {\"a\": 1, \"b\": 2}\nprint(d[\"a\"] + d[\"b\"])",
+   "answer": "3",
+   "explain": "d[\"a\"] 是 1，d[\"b\"] 是 2，相加得 3。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o02",
+   "type": "output",
+   "tags": [
+    "字典",
+    "修改"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "d = {\"a\": 1}\nd[\"b\"] = 2\nd[\"a\"] = 10\nprint(d)",
+   "answer": "{'a': 10, 'b': 2}",
+   "explain": "键不存在是新增（b），键已存在是修改（a 改成 10）。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o03",
+   "type": "output",
+   "tags": [
+    "字典",
+    "get"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "d = {\"a\": 1}\nprint(d.get(\"x\", 0))",
+   "answer": "0",
+   "explain": "键 x 不存在，get 返回给定的默认值 0。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o04",
+   "type": "output",
+   "tags": [
+    "字典",
+    "keys"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "d = {\"a\": 1, \"b\": 2}\nprint(list(d.keys()))\nprint(list(d.values()))",
+   "answer": "['a', 'b']\n[1, 2]",
+   "explain": "keys() 给出所有键、values() 给出所有值，转成列表后按插入顺序打印。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o05",
+   "type": "output",
+   "tags": [
+    "字典",
+    "len"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "d = {\"a\": 1, \"b\": 2}\nprint(len(d))\nd.pop(\"a\")\nprint(d)",
+   "answer": "2\n{'b': 2}",
+   "explain": "len(d) 是条目数 2；pop(\"a\") 删掉 a 这一条，剩下 {'b': 2}。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o06",
+   "type": "output",
+   "tags": [
+    "字典",
+    "遍历"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "for k, v in {\"x\": 1, \"y\": 2}.items():\n    print(k, v)",
+   "answer": "x 1\ny 2",
+   "explain": "items() 一次给出键和值，按插入顺序遍历。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o07",
+   "type": "output",
+   "tags": [
+    "字典",
+    "排序"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "d = {\"b\": 2, \"a\": 3, \"c\": 1}\nprint(sorted(d.items(), key=lambda kv: kv[1]))",
+   "answer": "[('c', 1), ('b', 2), ('a', 3)]",
+   "explain": "按每个二元组的第 2 个元素（即值）从小到大排，得到三对 (键, 值)。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o08",
+   "type": "output",
+   "tags": [
+    "字典",
+    "合并"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "d = {\"a\": 1, \"b\": 2}\ne = dict(d, c=3)\nprint(e)",
+   "answer": "{'a': 1, 'b': 2, 'c': 3}",
+   "explain": "dict(d, c=3) 用 d 的所有条目再加上 c=3，生成一个新字典，d 本身不变。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-o09",
+   "type": "output",
+   "tags": [
+    "字典",
+    "in"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "d = {\"a\": 1}\nprint(\"a\" in d, \"x\" in d)",
+   "answer": "True False",
+   "explain": "in 判断的是键在不在字典里，a 在、x 不在。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-f01",
+   "type": "fill",
+   "tags": [
+    "字典",
+    "get",
+    "计数"
+   ],
+   "q": "把 ___ 补完整，统计字符串里每个字符出现的次数。",
+   "code": "sentence = \"banana\"\ncounts = {}\nfor c in sentence:\n    counts[c] = ___ + 1\nprint(counts)",
+   "answer": "counts.get(c, 0)",
+   "out": "{'b': 1, 'a': 3, 'n': 2}",
+   "explain": "counts.get(c, 0) 在键不存在时返回 0，存在时返回当前计数，再加 1 就完成了计数。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-f02",
+   "type": "fill",
+   "tags": [
+    "字典",
+    "添加"
+   ],
+   "q": "把 ___ 补完整，让字典多出一个键 \"b\"，值为 2。",
+   "code": "d = {\"a\": 1}\nd[\"___\"] = 2\nprint(d)",
+   "answer": "b",
+   "out": "{'a': 1, 'b': 2}",
+   "explain": "用方括号赋值，键 b 原本不存在，所以是新增条目。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-f03",
+   "type": "fill",
+   "tags": [
+    "字典",
+    "遍历",
+    "items"
+   ],
+   "q": "把 ___ 补完整，让循环能同时拿到键 k 和值 v。",
+   "code": "d = {\"a\": 1, \"b\": 2}\nfor k, v in d.___():\n    print(k, v)\nprint(\"done\")",
+   "answer": "items",
+   "out": "a 1\nb 2\ndone",
+   "explain": "d.items() 返回所有 键-值 对，for k, v in d.items() 可以同时解包出键和值。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-f04",
+   "type": "fill",
+   "tags": [
+    "字典",
+    "pop",
+    "默认值"
+   ],
+   "q": "把 ___ 补完整，键 \"x\" 不存在时让 pop 返回默认值 0。",
+   "code": "d = {\"a\": 1}\nprint(d.pop(\"x\", ___))\nprint(d)",
+   "answer": "0",
+   "out": "0\n{'a': 1}",
+   "explain": "pop(键, 默认值)：键不存在时就返回这个默认值，字典不变。如果不给默认值，这里会报 KeyError。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-f05",
+   "type": "fill",
+   "tags": [
+    "字典",
+    "合并",
+    "update"
+   ],
+   "q": "把 ___ 补完整，把字典 b 的条目加进字典 a。",
+   "code": "a = {\"a\": 1}\nb = {\"b\": 2}\na.___(b)\nprint(a)",
+   "answer": "update",
+   "out": "{'a': 1, 'b': 2}",
+   "explain": "a.update(b) 把 b 的条目加进 a，a 被修改，b 不变。",
+   "ch": 7
+  },
+  {
+   "id": "ch7-f06",
+   "type": "fill",
+   "tags": [
+    "字典",
+    "keys",
+    "排序"
+   ],
+   "q": "把 ___ 补完整，输出按从小到大排好的键列表。",
+   "code": "d = {\"b\": 2, \"a\": 1}\nprint(sorted(d.___()))",
+   "answer": "keys",
+   "out": "['a', 'b']",
+   "explain": "d.keys() 给出所有键，sorted() 把它们排序成列表；直接 sorted(d) 效果一样。",
+   "ch": 7
+  },
+  {
+   "id": "ch8-q01",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "创建"
+   ],
+   "q": "用哪条语句可以创建一个空集合？",
+   "options": [
+    "{}",
+    "set()",
+    "[]",
+    "()"
+   ],
+   "answer": 1,
+   "explain": "{} 创建的是空字典；空集合只能用不带参数的 set()。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q02",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "去重"
+   ],
+   "q": "len({1, 2, 2, 3, 3}) 的值是？",
+   "options": [
+    "5",
+    "2",
+    "3",
+    "会报错"
+   ],
+   "answer": 2,
+   "explain": "集合会自动去重，剩下 1、2、3 共 3 个元素。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q03",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "元素"
+   ],
+   "q": "下面哪个对象不能直接放进集合里？",
+   "options": [
+    "数字 1",
+    "字符串 'a'",
+    "元组 (1, 2)",
+    "列表 [1, 2]"
+   ],
+   "answer": 3,
+   "explain": "集合元素必须可哈希（不可变）；列表可变，放进去会报 TypeError: unhashable type: 'list'。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q04",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "交集"
+   ],
+   "q": "a = {1, 2, 3}，b = {2, 3, 4}，a & b 的结果是？",
+   "options": [
+    "{2, 3}",
+    "{1, 4}",
+    "{1, 2, 3, 4}",
+    "{1}"
+   ],
+   "answer": 0,
+   "explain": "& 是交集，取两个集合都有的元素，即 2 和 3。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q05",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "差集"
+   ],
+   "q": "a = {1, 2, 3}，b = {2, 3, 4}，a - b 的结果是？",
+   "options": [
+    "{1}",
+    "{4}",
+    "{2, 3}",
+    "{1, 2, 3, 4}"
+   ],
+   "answer": 0,
+   "explain": "a - b 是差集：在 a 里但不在 b 里的元素，只有 1。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q06",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "对称差"
+   ],
+   "q": "Python 里集合的对称差运算符是？",
+   "options": [
+    "&",
+    "|",
+    "^",
+    "-"
+   ],
+   "answer": 2,
+   "explain": "^ 是对称差：只出现在其中一个集合里的元素；& 交集，| 并集，- 差集。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q07",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "访问"
+   ],
+   "q": "集合 s = {1, 2, 3}，执行 s[0] 会怎样？",
+   "options": [
+    "得到 1",
+    "得到 3",
+    "报 TypeError，集合不支持下标",
+    "得到随机一个元素"
+   ],
+   "answer": 2,
+   "explain": "集合无序，没有下标，不能用 s[0] 取值；通常用 in 判断成员，或用 for 遍历。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q08",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "删除"
+   ],
+   "q": "对集合用 remove(x) 和 discard(x) 的区别是？",
+   "options": [
+    "没区别",
+    "remove 删除并返回 x，discard 不返回",
+    "元素不存在时 remove 报 KeyError，discard 不报错",
+    "remove 只能删第一个，discard 删全部"
+   ],
+   "answer": 2,
+   "explain": "remove 找不到元素会抛 KeyError；discard 找不到就什么都不做。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q09",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "去重"
+   ],
+   "q": "a = {1, 2, 3}，执行 a.add(2) 后 a 有几个元素？",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "会报错"
+   ],
+   "answer": 1,
+   "explain": "集合不能有重复元素，2 已经在里面了，add 不会产生变化，仍是 3 个。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-q10",
+   "type": "choice",
+   "tags": [
+    "集合",
+    "并集"
+   ],
+   "q": "a = {1, 2}，下面哪个写法会报错？",
+   "options": [
+    "a | {3}",
+    "a.union([3])",
+    "a | [3]",
+    "a.union({3})"
+   ],
+   "answer": 2,
+   "explain": "| 运算符要求两边都是集合；union() 方法可以接收列表等可迭代对象。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o01",
+   "type": "output",
+   "tags": [
+    "集合",
+    "去重"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "s = {3, 1, 2, 3}\nprint(len(s), sorted(s))",
+   "answer": "3 [1, 2, 3]",
+   "explain": "重复的 3 被去重，len 为 3；sorted() 把元素排成列表再打印，顺序稳定。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o02",
+   "type": "output",
+   "tags": [
+    "集合",
+    "交集"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(sorted(a & b))",
+   "answer": "[2, 3]",
+   "explain": "& 求交集，公共元素是 2、3。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o03",
+   "type": "output",
+   "tags": [
+    "集合",
+    "差集"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(sorted(a - b), sorted(b - a))",
+   "answer": "[1] [4]",
+   "explain": "差集有方向：a - b 是 a 有 b 没有的，b - a 反过来。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o04",
+   "type": "output",
+   "tags": [
+    "集合",
+    "并集",
+    "对称差"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(sorted(a | b))\nprint(sorted(a ^ b))",
+   "answer": "[1, 2, 3, 4]\n[1, 4]",
+   "explain": "| 并集包含两边所有元素；^ 对称差只保留只在一侧的 1 和 4。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o05",
+   "type": "output",
+   "tags": [
+    "集合",
+    "成员",
+    "len"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "s = set('banana')\nprint(len(s))\nprint(sorted(s))\nprint('a' in s, 'z' in s)",
+   "answer": "3\n['a', 'b', 'n']\nTrue False",
+   "explain": "set('banana') 把字符串拆成不重复的字符 b、a、n，共 3 个；in 判断成员。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o06",
+   "type": "output",
+   "tags": [
+    "集合",
+    "增删"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = {1, 2}\na.add(3)\na.discard(1)\na.update([3, 4])\nprint(sorted(a))",
+   "answer": "[2, 3, 4]",
+   "explain": "add 加 3，discard 删 1，update 加入 3、4；3 已存在不会重复。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o07",
+   "type": "output",
+   "tags": [
+    "集合",
+    "去重"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "nums = [2, 1, 2, 3, 1]\nprint(len(set(nums)))\nprint(sorted(set(nums)))",
+   "answer": "3\n[1, 2, 3]",
+   "explain": "set(nums) 去重得到 {1, 2, 3}；len 是 3，sorted 后顺序固定。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o08",
+   "type": "output",
+   "tags": [
+    "集合",
+    "子集"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "a = {1, 2, 3}\nb = {1, 2, 4}\nprint({1, 2} < a, a <= b)\nprint(a.isdisjoint({9}))",
+   "answer": "True False\nTrue",
+   "explain": "{1, 2} 是 a 的真子集；a 不是 b 的子集，因为 3 不在 b 里；a 与 {9} 没有公共元素。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-o09",
+   "type": "output",
+   "tags": [
+    "集合",
+    "推导式"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(sorted({x * 2 for x in range(5) if x % 2}))",
+   "answer": "[2, 6]",
+   "explain": "range(5) 里奇数只有 1 和 3，分别乘 2 得到 2 和 6。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-f01",
+   "type": "fill",
+   "tags": [
+    "集合",
+    "去重"
+   ],
+   "q": "把 ___ 换成合适的内容，让代码去掉列表里的重复元素并输出元素个数。",
+   "code": "nums = [1, 2, 2, 3]\nprint(len(___ (nums)))",
+   "answer": "set",
+   "out": "3",
+   "explain": "set(nums) 把列表转成集合自动去重，len 得到 3。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-f02",
+   "type": "fill",
+   "tags": [
+    "集合",
+    "并集"
+   ],
+   "q": "把 ___ 换成并集运算符，使代码输出两个集合的全部元素。",
+   "code": "a = {1, 2}\nb = {2, 3}\nprint(sorted(a ___ b))",
+   "answer": "|",
+   "out": "[1, 2, 3]",
+   "explain": "| 是并集，重复的 2 只保留一个。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-f03",
+   "type": "fill",
+   "tags": [
+    "集合",
+    "创建"
+   ],
+   "q": "补全代码，创建一个空集合，然后输出它的长度和类型。",
+   "code": "s = ___\nprint(len(s), type(s).__name__)",
+   "answer": "set()",
+   "out": "0 set",
+   "explain": "空集合必须用 set()；{} 是空字典，不是空集合。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-f04",
+   "type": "fill",
+   "tags": [
+    "集合",
+    "删除"
+   ],
+   "q": "把 ___ 换成删除元素的方法，要求元素 9 不存在时也不报错。",
+   "code": "s = {1, 2, 3}\ns.___(9)\nprint(sorted(s))",
+   "answer": "discard",
+   "out": "[1, 2, 3]",
+   "explain": "discard 删除不存在的元素不报错；remove 会抛 KeyError。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-f05",
+   "type": "fill",
+   "tags": [
+    "集合",
+    "交集"
+   ],
+   "q": "把 ___ 换成交集运算符，使代码输出两个集合的公共元素。",
+   "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(sorted(a ___ b))",
+   "answer": "&",
+   "out": "[2, 3]",
+   "explain": "& 是交集运算符，只保留两边都有的元素。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-f06",
+   "type": "fill",
+   "tags": [
+    "集合",
+    "对称差"
+   ],
+   "q": "把 ___ 换成对称差运算符，使代码输出只在一个集合中出现的元素。",
+   "code": "print(sorted({1, 2, 3} ___ {3, 4}))",
+   "answer": "^",
+   "out": "[1, 2, 4]",
+   "explain": "^ 是对称差，3 同时在两边，被去掉。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-f07",
+   "type": "fill",
+   "tags": [
+    "集合",
+    "子集"
+   ],
+   "q": "把 ___ 换成判断子集的运算符，使代码输出 True。",
+   "code": "print({1, 2} ___ {1, 2, 3})",
+   "answer": [
+    "<=",
+    "<"
+   ],
+   "out": "True",
+   "explain": "{1, 2} 是 {1, 2, 3} 的子集，<= 表示子集；因为两边不相等，< 也成立。",
+   "ch": 8
+  },
+  {
+   "id": "ch8-f08",
+   "type": "fill",
+   "tags": [
+    "集合",
+    "frozenset"
+   ],
+   "q": "把 ___ 换成一个不可变、可哈希的集合类型，使代码能当字典的键使用。",
+   "code": "d = {___({'a', 'b'}): '第一组'}\nprint(len(d))",
+   "answer": "frozenset",
+   "out": "1",
+   "explain": "frozenset 是不可变集合，可以当字典的键；普通 set 不行，会报 unhashable type。",
+   "ch": 8
+  },
+  {
+   "id": "ch9-q01",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "定义"
+   ],
+   "q": "在 Python 中定义函数用哪个关键字？",
+   "options": [
+    "function",
+    "def",
+    "func",
+    "lambda"
+   ],
+   "answer": 1,
+   "explain": "def 用来定义函数；lambda 用来定义简单的匿名函数。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q02",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "参数"
+   ],
+   "q": "定义 def greet_user(username): 时，括号里的 username 叫什么？",
+   "options": [
+    "实参（argument）",
+    "形参（parameter）",
+    "返回值",
+    "函数名"
+   ],
+   "answer": 1,
+   "explain": "定义函数时声明、用来接收信息的叫形参；调用时真正传进去的值叫实参。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q03",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "位置参数"
+   ],
+   "q": "def describe_pet(animal_type, pet_name) 定义好后，调用 describe_pet('cat', 'harry')，animal_type 的值是？",
+   "options": [
+    "'cat'",
+    "'harry'",
+    "None",
+    "两个值都给它"
+   ],
+   "answer": 0,
+   "explain": "位置参数按顺序对应形参：第一个实参 'cat' 给第一个形参 animal_type。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q04",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "关键字参数"
+   ],
+   "q": "关于关键字参数，下面说法正确的是？",
+   "options": [
+    "必须严格按定义时的顺序写",
+    "可以按任意顺序写，只要参数名写对",
+    "关键字参数不能和位置参数一起用",
+    "关键字参数只能用于默认参数"
+   ],
+   "answer": 1,
+   "explain": "关键字参数靠名字对应形参，所以顺序可以不同；它也可以和位置参数混用（位置参数在前）。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q05",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "默认值"
+   ],
+   "q": "def f(a, b=2): return a + b，调用 f(5) 的结果是？",
+   "options": [
+    "5",
+    "7",
+    "52",
+    "报错，缺少参数 b"
+   ],
+   "answer": 1,
+   "explain": "没传 b 时使用默认值 2，所以 5 + 2 = 7。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q06",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "默认值"
+   ],
+   "q": "下面哪个函数定义会报 SyntaxError？",
+   "options": [
+    "def f(a, b=1): ...",
+    "def f(a=1, b=2): ...",
+    "def f(a, b=1, c=2): ...",
+    "def f(a=1, b): ..."
+   ],
+   "answer": 3,
+   "explain": "带默认值的参数必须放在不带默认值的参数后面，def f(a=1, b) 把顺序写反了。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q07",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "返回值"
+   ],
+   "q": "一个函数里没有写 return 语句，调用它得到的返回值是？",
+   "options": [
+    "0",
+    "None",
+    "空字符串",
+    "会报错"
+   ],
+   "answer": 1,
+   "explain": "没有 return 的函数默认返回 None。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q08",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "返回值"
+   ],
+   "q": "return 语句的作用是？",
+   "options": [
+    "在屏幕上打印一个值",
+    "把值送回调用处，并立刻结束这个函数",
+    "结束整个程序",
+    "把值存进函数名里"
+   ],
+   "answer": 1,
+   "explain": "return 把值交还给调用者，同时马上结束函数；return 后面的代码不会执行。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q09",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "不定参数"
+   ],
+   "q": "def f(*args): print(args)，调用 f(1, 2) 时 args 是什么？",
+   "options": [
+    "列表 [1, 2]",
+    "元组 (1, 2)",
+    "字典 {'a': 1, 'b': 2}",
+    "数字 3"
+   ],
+   "answer": 1,
+   "explain": "* 会把多出来的位置实参收集成一个元组。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q10",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "局部变量"
+   ],
+   "q": "x = 1 之后，在函数里写 x = 5（没写 global），结果是？",
+   "options": [
+    "外面的 x 也变成 5",
+    "只在函数里创建/修改局部变量，外面的 x 还是 1",
+    "报 SyntaxError",
+    "把全局的 x 删掉"
+   ],
+   "answer": 1,
+   "explain": "函数里赋值的变量默认是局部变量，与外面同名的变量互不相干。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q11",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "global"
+   ],
+   "q": "想在函数里修改外面的全局变量 count，应该怎么做？",
+   "options": [
+    "在调用处写 global count",
+    "在函数里写 global count 再修改",
+    "把 count 改成大写 COUNT",
+    "只能靠 return 返回，没有办法修改"
+   ],
+   "answer": 1,
+   "explain": "在函数内用 global count 声明后，函数里的赋值才会改到全局的那个 count。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q12",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "lambda"
+   ],
+   "q": "下面哪个 lambda 写法是正确的（返回 x 的 2 倍）？",
+   "options": [
+    "lambda x: x * 2",
+    "lambda x -> x * 2",
+    "def lambda(x): return x * 2",
+    "lambda (x): x * 2"
+   ],
+   "answer": 0,
+   "explain": "lambda 的格式是 lambda 参数: 表达式，表达式前面是冒号，不能写 ->。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q13",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "lambda"
+   ],
+   "q": "filter(f, 序列) 做什么？",
+   "options": [
+    "对每个元素调用 f，保留 f 返回 True 的元素",
+    "对序列求和",
+    "把所有元素都变成 True",
+    "删除整个序列"
+   ],
+   "answer": 0,
+   "explain": "filter 把每个元素交给 f 判断，返回 True 的才留下；结果通常用 list() 或 for 取出来。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q14",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "参数"
+   ],
+   "q": "def f(a, b): 之后只调用 f(1)，会怎样？",
+   "options": [
+    "b 自动变成 None",
+    "抛 TypeError，提示缺少必需的位置参数",
+    "b 自动变成 0",
+    "1 会被同时传给 a 和 b"
+   ],
+   "answer": 1,
+   "explain": "a、b 都没有默认值，少传实参就是参数个数不对，Python 会报 TypeError。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-q15",
+   "type": "choice",
+   "tags": [
+    "函数",
+    "调用"
+   ],
+   "q": "定义 def greet(): print('hi') 之后，只写一行 greet（不带括号），会发生什么？",
+   "options": [
+    "执行并打印 hi",
+    "不会执行，只是取到了函数这个对象",
+    "报 SyntaxError",
+    "打印函数名 greet"
+   ],
+   "answer": 1,
+   "explain": "调用函数要写括号 greet()；不加括号只是引用函数本身，不会执行。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o01",
+   "type": "output",
+   "tags": [
+    "函数",
+    "调用"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def greet_user():\n    print(\"Hello!\")\n\ngreet_user()",
+   "answer": "Hello!",
+   "explain": "定义之后调用了一次 greet_user()，执行函数体里的 print。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o02",
+   "type": "output",
+   "tags": [
+    "函数",
+    "参数"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def greet_user(username):\n    print(\"Hello, \" + username.title() + \"!\")\n\ngreet_user('jesse')",
+   "answer": "Hello, Jesse!",
+   "explain": "实参 'jesse' 传给形参 username，title() 把首字母变成大写。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o03",
+   "type": "output",
+   "tags": [
+    "函数",
+    "默认值"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def describe_pet(pet_name, animal_type='dog'):\n    print(f\"I have a {animal_type}.\")\n    print(f\"My {animal_type}'s name is {pet_name.title()}.\")\n\ndescribe_pet('willie')",
+   "answer": "I have a dog.\nMy dog's name is Willie.",
+   "explain": "调用时没传 animal_type，使用默认值 dog。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o04",
+   "type": "output",
+   "tags": [
+    "函数",
+    "关键字参数"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def make_shirt(size, message):\n    print(f\"这件 {size} 码的 T 恤印着：{message}\")\n\nmake_shirt(message=\"Python\", size=\"L\")",
+   "answer": "这件 L 码的 T 恤印着：Python",
+   "explain": "关键字参数按名字对应形参，写的顺序和定义时不同也没关系。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o05",
+   "type": "output",
+   "tags": [
+    "函数",
+    "返回值"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def add(a, b):\n    return a + b\n\nresult = add(3, 4)\nprint(result)\nprint(add(result, 10))",
+   "answer": "7\n17",
+   "explain": "return 把 7 交给 result；再用 7 和 10 调用 add，返回 17。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o06",
+   "type": "output",
+   "tags": [
+    "函数",
+    "返回值"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def f():\n    print(\"A\")\n    return 1\n    print(\"B\")\n\nprint(f())",
+   "answer": "A\n1",
+   "explain": "return 1 执行后函数立刻结束，后面的 print('B') 不会执行；外层的 print 再打印返回值 1。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o07",
+   "type": "output",
+   "tags": [
+    "函数",
+    "不定参数"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def make_pizza(*toppings):\n    print(toppings)\n\nmake_pizza('pepperoni')\nmake_pizza('mushrooms', 'green peppers', 'extra cheese')",
+   "answer": "('pepperoni',)\n('mushrooms', 'green peppers', 'extra cheese')",
+   "explain": "*toppings 把所有位置实参收集成元组，一个参数时元组末尾也有逗号。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o08",
+   "type": "output",
+   "tags": [
+    "函数",
+    "局部变量"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "x = 10\n\ndef f():\n    x = 20\n    return x\n\nprint(f(), x)",
+   "answer": "20 10",
+   "explain": "函数里的 x = 20 是局部变量，返回 20；外面的 x 仍然是 10。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o09",
+   "type": "output",
+   "tags": [
+    "函数",
+    "global"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "count = 0\n\ndef add():\n    global count\n    count += 1\n\nadd()\nadd()\nprint(count)",
+   "answer": "2",
+   "explain": "global 声明后，函数里的 count += 1 改的是全局的 count，调用两次得到 2。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o10",
+   "type": "output",
+   "tags": [
+    "函数",
+    "lambda"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "nums = [3, 5, -7, 4, -1, 0, -9]\nprint(list(filter(lambda x: x < 0, nums)))",
+   "answer": "[-7, -1, -9]",
+   "explain": "lambda x: x < 0 只让负数返回 True 被保留，filter 返回迭代器，list() 转成列表打印。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-o11",
+   "type": "output",
+   "tags": [
+    "函数",
+    "lambda"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "print(sorted([5, 2, 8], key=lambda n: -n))",
+   "answer": "[8, 5, 2]",
+   "explain": "key 给每个元素取 -n 作排序依据，-8 < -5 < -2，所以按 8、5、2 的顺序排。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-f01",
+   "type": "fill",
+   "tags": [
+    "函数",
+    "定义"
+   ],
+   "q": "把 ___ 补完整，定义一个会在被调用时打印 Hello! 的函数。",
+   "code": "___ greet_user():\n    print(\"Hello!\")\n\ngreet_user()",
+   "answer": "def",
+   "out": "Hello!",
+   "explain": "定义函数用关键字 def，后面是函数名和括号，行末要有冒号。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-f02",
+   "type": "fill",
+   "tags": [
+    "函数",
+    "默认值"
+   ],
+   "q": "把 ___ 补完整，让 animal_type 的默认值是 'dog'。",
+   "code": "def describe_pet(pet_name, animal_type=___):\n    print(f\"{animal_type}: {pet_name.title()}\")\n\ndescribe_pet(\"willie\")",
+   "answer": [
+    "'dog'",
+    "\"dog\""
+   ],
+   "out": "dog: Willie",
+   "explain": "默认值写在形参名后面，用等号连接；调用时不传就用它，所以只打印出 dog: Willie。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-f03",
+   "type": "fill",
+   "tags": [
+    "函数",
+    "不定参数"
+   ],
+   "q": "把 ___ 补完整，让函数能接收任意多个配料（多出来的实参收进元组）。",
+   "code": "def make_pizza(___toppings):\n    print(toppings)\n\nmake_pizza(\"pepperoni\", \"cheese\")",
+   "answer": "*",
+   "out": "('pepperoni', 'cheese')",
+   "explain": "在形参名前加 *，它就会接收所有位置实参并组成元组；不加 * 时传两个参数会报 TypeError。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-f04",
+   "type": "fill",
+   "tags": [
+    "函数",
+    "global"
+   ],
+   "q": "把 ___ 补完整，让函数修改外面的 count。",
+   "code": "count = 0\n\ndef add():\n    ___ count\n    count += 1\n\nadd()\nprint(count)",
+   "answer": "global",
+   "out": "1",
+   "explain": "函数里要用 global count 声明，count += 1 才会改到全局变量；否则会把它当局部变量而报 UnboundLocalError。",
+   "ch": 9
+  },
+  {
+   "id": "ch9-f05",
+   "type": "fill",
+   "tags": [
+    "函数",
+    "lambda"
+   ],
+   "q": "把 ___ 补完整，只留下列表里的负数并打印出来。",
+   "code": "nums = [3, 5, -7, 4, -1, 0, -9]\nprint(list(filter(lambda x: ___, nums)))",
+   "answer": "x < 0",
+   "out": "[-7, -1, -9]",
+   "explain": "lambda x: x < 0 对每个元素判断是否为负数，filter 只保留返回 True 的元素。",
+   "ch": 9
+  },
+  {
+   "id": "ch10-q01",
+   "type": "choice",
+   "tags": [
+    "作用域",
+    "局部变量"
+   ],
+   "q": "函数内部赋值的变量 x，在函数外面直接 print(x) 会怎样？",
+   "options": [
+    "输出 0",
+    "输出 None",
+    "抛出 NameError（x 未定义）",
+    "自动变成全局变量"
+   ],
+   "answer": 2,
+   "explain": "函数内赋值的 x 是局部变量，作用域只在函数内，出了函数就访问不到，所以抛 NameError。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q02",
+   "type": "choice",
+   "tags": [
+    "作用域",
+    "同名变量"
+   ],
+   "q": "x = 10 是全局变量；函数 f 内部先写 x = 5。f 里面的 print(x) 输出什么？",
+   "options": [
+    "10",
+    "5",
+    "15",
+    "报错"
+   ],
+   "answer": 1,
+   "explain": "局部变量和全局变量同名时，函数内局部优先，局部变量屏蔽全局变量，所以是 5。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q03",
+   "type": "choice",
+   "tags": [
+    "global",
+    "作用域"
+   ],
+   "q": "在函数里想给全局变量重新赋值，要用哪个关键字？",
+   "options": [
+    "local",
+    "extern",
+    "global",
+    "nonlocal"
+   ],
+   "answer": 2,
+   "explain": "在函数体里先写 global x，声明 x 是全局变量，之后对 x 的赋值才会改到外面的 x。local / extern 不是 Python 关键字；nonlocal 用于嵌套函数里的外层局部变量。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q04",
+   "type": "choice",
+   "tags": [
+    "作用域",
+    "global"
+   ],
+   "q": "函数里对 x 赋值但没写 global，会发生什么？",
+   "options": [
+    "修改全局 x",
+    "在函数里创建一个同名局部变量",
+    "语法错误，无法运行",
+    "把全局 x 删除"
+   ],
+   "answer": 1,
+   "explain": "不带 global 的赋值会创建局部变量，它屏蔽同名的全局变量，外面的 x 不变。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q05",
+   "type": "choice",
+   "tags": [
+    "递归",
+    "终止条件"
+   ],
+   "q": "每个递归函数必须包含哪两部分？",
+   "options": [
+    "循环和判断",
+    "终止条件和递归步骤",
+    "全局变量和局部变量",
+    "参数和返回值"
+   ],
+   "answer": 1,
+   "explain": "终止条件决定何时停止并直接返回；递归步骤把第 n 步化到第 n-1 步。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q06",
+   "type": "choice",
+   "tags": [
+    "递归",
+    "阶乘"
+   ],
+   "q": "用递归函数 fact(n) 求阶乘，终止条件 n == 1 时要返回什么？",
+   "options": [
+    "返回 0",
+    "返回 1",
+    "返回 n",
+    "返回 None"
+   ],
+   "answer": 1,
+   "explain": "1! = 1。如果返回 0，后面的结果乘出来就全是 0。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q07",
+   "type": "choice",
+   "tags": [
+    "递归",
+    "阶乘"
+   ],
+   "q": "按 PPT 的递归写法 fact(n) = n * fact(n-1)，fact(5) 等于？",
+   "options": [
+    "24",
+    "120",
+    "60",
+    "720"
+   ],
+   "answer": 1,
+   "explain": "5 × 4 × 3 × 2 × 1 = 120。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q08",
+   "type": "choice",
+   "tags": [
+    "递归",
+    "斐波那契"
+   ],
+   "q": "斐波那契数列从 1, 1 开始，后面每项是前两项之和。第 6 项是？",
+   "options": [
+    "5",
+    "8",
+    "13",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "1, 1, 2, 3, 5, 8 —— 第 6 项是 8。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q09",
+   "type": "choice",
+   "tags": [
+    "递归",
+    "最大公约数"
+   ],
+   "q": "欧几里得算法 gcd(a, b) = gcd(b, a % b)，它的终止条件是什么？",
+   "options": [
+    "a == 0",
+    "b == 0",
+    "a == b",
+    "a % b == 1"
+   ],
+   "answer": 1,
+   "explain": "b 变成 0 时，a 就是最大公约数。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q10",
+   "type": "choice",
+   "tags": [
+    "递归",
+    "终止条件"
+   ],
+   "q": "递归函数忘了写终止条件，运行时通常会发生什么？",
+   "options": [
+    "自动停止",
+    "程序一直算下去，不会报错",
+    "RecursionError（递归深度超限）",
+    "返回 None"
+   ],
+   "answer": 2,
+   "explain": "递归一直往下调用，超过 Python 的递归深度上限就会抛 RecursionError，所以一定要有终止条件。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q11",
+   "type": "choice",
+   "tags": [
+    "递归",
+    "效率"
+   ],
+   "q": "用递归 fibo(n) = fibo(n-1) + fibo(n-2) 求第 n 项，n 变大后为什么很慢？",
+   "options": [
+    "因为 Python 不能递归",
+    "因为同一个 fibo(k) 被重复算了很多次",
+    "因为加法的次数太多",
+    "因为要排序"
+   ],
+   "answer": 1,
+   "explain": "例如算 fibo(5) 要分别算 fibo(4) 和 fibo(3)，而 fibo(3) 在 fibo(4) 里又算了一遍，重复计算呈指数增长。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q12",
+   "type": "choice",
+   "tags": [
+    "作用域",
+    "代码块"
+   ],
+   "q": "Python 里，在 if / for 语句块里赋值的变量，出了这个 if / for 还能访问吗？",
+   "options": [
+    "不能，if/for 也有独立作用域",
+    "能，if/for 不会产生新的作用域，变量仍属于所在函数（或全局）",
+    "只有 for 可以",
+    "只有 if 可以"
+   ],
+   "answer": 1,
+   "explain": "Python 的作用域单位是函数、类、模块，不是 if/for 代码块。所以在函数里 if 分支赋值的变量，函数里其他地方也能用。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q13",
+   "type": "choice",
+   "tags": [
+    "作用域",
+    "global"
+   ],
+   "q": "全局有 x = 10，函数里写 x = x + 1（没写 global），会发生什么？",
+   "options": [
+    "全局 x 变成 11",
+    "抛出 UnboundLocalError",
+    "x 是 10",
+    "抛出 SyntaxError"
+   ],
+   "answer": 1,
+   "explain": "函数里出现对 x 的赋值，Python 就把 x 当作局部变量；执行 x + 1 时局部变量还没赋值，所以抛 UnboundLocalError。想改全局变量要先写 global x。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-q14",
+   "type": "choice",
+   "tags": [
+    "综合",
+    "字典"
+   ],
+   "q": "用字典统计单词出现次数时，freq[w] = freq.get(w, 0) + 1 里的 get(w, 0) 是什么意思？",
+   "options": [
+    "取字典第 0 个元素",
+    "w 在字典里就返回它的值，不在就返回 0（不报 KeyError）",
+    "把 w 的值设为 0",
+    "删除 w"
+   ],
+   "answer": 1,
+   "explain": "dict.get(key, default)：键存在就返回对应的值，不存在就返回 default（这里 0），所以第一次见到的单词也能从 0 开始计数。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o01",
+   "type": "output",
+   "tags": [
+    "作用域",
+    "全局变量"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "x = 100\n\ndef f():\n    print(x)\n\nf()\nprint(x)",
+   "answer": "100\n100",
+   "explain": "x 在函数外赋值，是全局变量，函数里可以直接读；函数没有给 x 赋值，所以不会创建局部变量。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o02",
+   "type": "output",
+   "tags": [
+    "作用域",
+    "同名变量"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "x = 10\n\ndef f():\n    x = 5\n    print(x)\n    return x * x\n\nprint(f())\nprint(x)",
+   "answer": "5\n25\n10",
+   "explain": "函数里的 x 是局部变量，屏蔽了全局的 x；return 后外面打印的仍是全局的 x = 10。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o03",
+   "type": "output",
+   "tags": [
+    "作用域",
+    "global"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "x = 10\n\ndef f():\n    global x\n    x = 5\n    return x * x\n\nprint(f())\nprint(x)",
+   "answer": "25\n5",
+   "explain": "global x 声明 x 是全局变量，函数里的 x = 5 改的是外面的 x，所以函数外也变成 5。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o04",
+   "type": "output",
+   "tags": [
+    "递归",
+    "阶乘"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def fact(n):\n    if n == 1:\n        return 1\n    return n * fact(n - 1)\n\nprint(fact(5))",
+   "answer": "120",
+   "explain": "5 × 4 × 3 × 2 × 1 = 120。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o05",
+   "type": "output",
+   "tags": [
+    "递归",
+    "斐波那契"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def fibo(n):\n    if n == 1 or n == 2:\n        return 1\n    return fibo(n - 1) + fibo(n - 2)\n\nprint([fibo(i) for i in range(1, 9)])",
+   "answer": "[1, 1, 2, 3, 5, 8, 13, 21]",
+   "explain": "前 8 项：第 1、2 项是 1，之后每项是前两项之和。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o06",
+   "type": "output",
+   "tags": [
+    "递归",
+    "最大公约数"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def gcd(a, b):\n    if b == 0:\n        return a\n    return gcd(b, a % b)\n\nprint(gcd(12, 24), gcd(48, 24), gcd(15, 11), gcd(15, 35))",
+   "answer": "12 24 1 5",
+   "explain": "print 用逗号分隔多个值，默认用空格隔开。gcd(15, 11) = 1，因为 15 和 11 互质。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o07",
+   "type": "output",
+   "tags": [
+    "递归",
+    "数列"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def t(n):\n    if n <= 3:\n        return 1\n    return t(n - 1) + t(n - 2) + t(n - 3)\n\nprint(t(8), t(9))",
+   "answer": "31 57",
+   "explain": "数列 1, 1, 1, 3, 5, 9, 17, 31, 57 …，每项是前三项之和：t(8) = 31，t(9) = 57。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o08",
+   "type": "output",
+   "tags": [
+    "综合",
+    "字典"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "scores = {\"01\": [67, 88, 45], \"02\": [97, 68, 85], \"03\": [97, 98, 95]}\nfor sid, marks in scores.items():\n    print(sid, sum(marks), round(sum(marks) / len(marks), 2))",
+   "answer": "01 200 66.67\n02 250 83.33\n03 290 96.67",
+   "explain": "items() 一次拿到学号和三门成绩。200/3 = 66.666…，保留两位小数是 66.67。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-o09",
+   "type": "output",
+   "tags": [
+    "综合",
+    "缩略词"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "def acronym(phrase):\n    return \"\".join(w[0].upper() for w in phrase.split())\n\nprint(acronym(\"very important person\"))\nprint(acronym(\"central processing unit\"))",
+   "answer": "VIP\nCPU",
+   "explain": "split() 拆词，w[0].upper() 取首字母并大写，join 把字母拼成一个字符串。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-f01",
+   "type": "fill",
+   "tags": [
+    "递归",
+    "阶乘"
+   ],
+   "q": "把 ___ 补完整，让 fact(5) 输出 120。",
+   "code": "def fact(n):\n    if n == 1:\n        return 1\n    return n * ___\n\nprint(fact(5))",
+   "answer": [
+    "fact(n - 1)",
+    "fact(n-1)"
+   ],
+   "out": "120",
+   "explain": "递归步骤 n! = n × (n-1)!，参数必须比 n 小，问题才会一步步化到终止条件 n == 1。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-f02",
+   "type": "fill",
+   "tags": [
+    "作用域",
+    "global"
+   ],
+   "q": "在函数里改全局变量 x，把 ___ 补完整。",
+   "code": "x = 10\n\ndef f():\n    ___ x\n    x = 5\n\nf()\nprint(x)",
+   "answer": "global",
+   "out": "5",
+   "explain": "写 global x 后，函数里的 x = 5 改的是全局变量；不写的话只会创建局部变量，外面仍是 10。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-f03",
+   "type": "fill",
+   "tags": [
+    "递归",
+    "斐波那契"
+   ],
+   "q": "补上终止条件，让 fibo(7) 输出 13。",
+   "code": "def fibo(n):\n    if n <= ___:\n        return 1\n    return fibo(n - 1) + fibo(n - 2)\n\nprint(fibo(7))",
+   "answer": "2",
+   "out": "13",
+   "explain": "斐波那契第 1、2 项都是 1，所以 n ≤ 2 时直接返回 1，不再往下递归。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-f04",
+   "type": "fill",
+   "tags": [
+    "递归",
+    "最大公约数"
+   ],
+   "q": "补上欧几里得算法的递归步骤，让 gcd(84, 36) 输出 12。",
+   "code": "def gcd(a, b):\n    if b == 0:\n        return a\n    return ___\n\nprint(gcd(84, 36))",
+   "answer": [
+    "gcd(b, a % b)",
+    "gcd(b, a%b)"
+   ],
+   "out": "12",
+   "explain": "gcd(a, b) = gcd(b, a % b)，每次把第一个数换成 b、第二个数换成余数，直到 b 为 0。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-f05",
+   "type": "fill",
+   "tags": [
+    "综合",
+    "字典"
+   ],
+   "q": "补上字典计数的默认值，让 freq[\"apple\"] 输出 3。",
+   "code": "words = [\"apple\", \"banana\", \"apple\", \"pear\", \"apple\"]\nfreq = {}\nfor w in words:\n    freq[w] = freq.get(w, ___) + 1\nprint(freq[\"apple\"])",
+   "answer": "0",
+   "out": "3",
+   "explain": "单词第一次出现时 get(w, 0) 返回 0，之后返回已有次数；这样不用先判断 w 在不在字典里。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-f06",
+   "type": "fill",
+   "tags": [
+    "综合",
+    "缩略词"
+   ],
+   "q": "补上拆词的部分，让 acronym(\"very important person\") 输出 VIP。",
+   "code": "def acronym(phrase):\n    return \"\".join(w[0].upper() for w in ___)\n\nprint(acronym(\"very important person\"))",
+   "answer": "phrase.split()",
+   "out": "VIP",
+   "explain": "split() 按空白把短语拆成单词列表，再对每个单词取首字母 w[0] 并转大写。",
+   "ch": 10
+  },
+  {
+   "id": "ch10-f07",
+   "type": "fill",
+   "tags": [
+    "综合",
+    "多参数"
+   ],
+   "q": "补上形参前的符号，让 total 能接收任意多个参数并输出 6。",
+   "code": "def total(___nums):\n    return sum(nums)\n\nprint(total(1, 2, 3))",
+   "answer": "*",
+   "out": "6",
+   "explain": "形参前加 *，就能把任意多个位置参数收进一个元组 nums，sum(nums) 再把它们加起来。",
+   "ch": 10
+  },
+  {
+   "id": "ch11-q01",
+   "type": "choice",
+   "tags": [
+    "文件",
+    "open",
+    "模式"
+   ],
+   "q": "用 open(p, \"w\") 打开一个已经存在的文件，会发生什么？",
+   "options": [
+    "保留原内容，在末尾继续写",
+    "清空原内容，从头开始写",
+    "只能读不能写",
+    "直接报错"
+   ],
+   "answer": 1,
+   "explain": "w 模式会把文件清空再从头写；想在末尾继续写要用 a 模式。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q02",
+   "type": "choice",
+   "tags": [
+    "文件",
+    "open",
+    "模式"
+   ],
+   "q": "想在文件末尾追加内容（不覆盖原来已有的内容），应该用哪个模式？",
+   "options": [
+    "\"r\"",
+    "\"w\"",
+    "\"a\"",
+    "\"b\""
+   ],
+   "answer": 2,
+   "explain": "a 是追加（append）模式，文件不存在会新建，存在就从末尾接着写。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q03",
+   "type": "choice",
+   "tags": [
+    "文件",
+    "read"
+   ],
+   "q": "f.read() 的返回值是什么？",
+   "options": [
+    "一个列表，每行一个元素",
+    "一个字符串，包含文件全部内容",
+    "文件的第一行",
+    "文件的字符个数"
+   ],
+   "answer": 1,
+   "explain": "read() 把整个文件读成一个字符串，换行符也在里面；readlines() 才返回列表。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q04",
+   "type": "choice",
+   "tags": [
+    "文件",
+    "readlines"
+   ],
+   "q": "f.readlines() 的返回值是什么？",
+   "options": [
+    "整个文件拼成的一个字符串",
+    "一个列表，每一行是一个元素（保留 \\n）",
+    "一个字典，键是行号",
+    "一个整数，表示行数"
+   ],
+   "answer": 1,
+   "explain": "readlines() 返回列表，每行一个元素，行尾的换行符会保留在元素字符串里。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q05",
+   "type": "choice",
+   "tags": [
+    "文件",
+    "readline"
+   ],
+   "q": "连续调用两次 f.readline() 会怎样？",
+   "options": [
+    "两次都返回文件全部内容",
+    "第一次返回第一行，第二次返回第二行",
+    "每次都返回同一个字符",
+    "第二次一定报错"
+   ],
+   "answer": 1,
+   "explain": "readline() 每调用一次读一行，并且读写位置往后移；到文件末尾会返回空字符串。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q06",
+   "type": "choice",
+   "tags": [
+    "文件",
+    "write"
+   ],
+   "q": "f.write(\"abc\") 的返回值是什么？",
+   "options": [
+    "None",
+    "True",
+    "写入的字符数 3",
+    "文件对象本身"
+   ],
+   "answer": 2,
+   "explain": "write() 返回实际写入的字符数，PPT 里连续写两个 7 字字符串都回显 7。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q07",
+   "type": "choice",
+   "tags": [
+    "文件",
+    "with"
+   ],
+   "q": "用 with open(...) as f: 读文件，主要好处是？",
+   "options": [
+    "缩进块结束后会自动关闭文件",
+    "不需要指定模式",
+    "会自动创建目录",
+    "读写速度更快"
+   ],
+   "answer": 0,
+   "explain": "with 会在块结束时自动调用 close()，即使块里出错也会关，不用手动 close。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q08",
+   "type": "choice",
+   "tags": [
+    "文件",
+    "seek"
+   ],
+   "q": "f.seek(0) 的作用是？",
+   "options": [
+    "删除第一行",
+    "把读写位置移回文件开头",
+    "把读写位置移到文件末尾",
+    "关闭文件"
+   ],
+   "answer": 1,
+   "explain": "seek(位置) 移动读写位置，0 就是文件开头；移到末尾是 seek(0, 2)。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q09",
+   "type": "choice",
+   "tags": [
+    "异常",
+    "else",
+    "try"
+   ],
+   "q": "try / except / else 中，else 分支什么时候执行？",
+   "options": [
+    "try 中发生异常时",
+    "try 中没发生异常时",
+    "无论有没有异常都执行",
+    "永远不会执行"
+   ],
+   "answer": 1,
+   "explain": "try 里没出异常 → 执行 else；出了异常 → 执行匹配的 except，else 不执行。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q10",
+   "type": "choice",
+   "tags": [
+    "异常",
+    "finally"
+   ],
+   "q": "finally 分支什么时候执行？",
+   "options": [
+    "只有发生异常时",
+    "只有没发生异常时",
+    "无论有没有异常都会执行",
+    "只有同时写了 else 才执行"
+   ],
+   "answer": 2,
+   "explain": "finally 总会执行（常用来做收尾、关闭资源），它和有没有异常无关。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q11",
+   "type": "choice",
+   "tags": [
+    "异常",
+    "ZeroDivisionError"
+   ],
+   "q": "Python 中执行 1 / 0 会抛出哪种异常？",
+   "options": [
+    "ValueError",
+    "ZeroDivisionError",
+    "IndexError",
+    "KeyError"
+   ],
+   "answer": 1,
+   "explain": "除数为 0 时抛出 ZeroDivisionError，PPT 例 7-1 就是捕获它。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q12",
+   "type": "choice",
+   "tags": [
+    "异常",
+    "FileNotFoundError"
+   ],
+   "q": "以 r 模式打开一个不存在的文件，会抛出哪种异常？",
+   "options": [
+    "FileNotFoundError",
+    "ValueError",
+    "KeyError",
+    "IndexError"
+   ],
+   "answer": 0,
+   "explain": "文件不存在会抛出 FileNotFoundError（旧教材常写 IOError）。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q13",
+   "type": "choice",
+   "tags": [
+    "异常",
+    "ValueError"
+   ],
+   "q": "执行 int(\"abc\") 会抛出哪种异常？",
+   "options": [
+    "IndexError",
+    "ZeroDivisionError",
+    "ValueError",
+    "KeyError"
+   ],
+   "answer": 2,
+   "explain": "字符串不能转成整数，抛出 ValueError。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q14",
+   "type": "choice",
+   "tags": [
+    "异常",
+    "IndexError"
+   ],
+   "q": "a = [1, 2, 3] 时，a[5] 会抛出哪种异常？",
+   "options": [
+    "KeyError",
+    "ValueError",
+    "ZeroDivisionError",
+    "IndexError"
+   ],
+   "answer": 3,
+   "explain": "列表下标超出范围抛出 IndexError。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-q15",
+   "type": "choice",
+   "tags": [
+    "异常",
+    "KeyError"
+   ],
+   "q": "d = {\"a\": 1} 时，d[\"b\"] 会抛出哪种异常？",
+   "options": [
+    "KeyError",
+    "IndexError",
+    "ValueError",
+    "FileNotFoundError"
+   ],
+   "answer": 0,
+   "explain": "字典里没有这个键，抛出 KeyError；不确定有没有键时可以用 d.get(\"b\")。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o01",
+   "type": "output",
+   "tags": [
+    "文件",
+    "write",
+    "read"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"hello\")\nwith open(p, encoding=\"utf-8\") as f:\n    print(f.read())",
+   "answer": "hello",
+   "explain": "w 模式写入 hello，再以默认的 r 模式读出来，原样输出。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o02",
+   "type": "output",
+   "tags": [
+    "文件",
+    "readline"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"one\\ntwo\\nthree\\n\")\nwith open(p, encoding=\"utf-8\") as f:\n    print(f.readline().strip())\n    print(f.readline().strip())",
+   "answer": "one\ntwo",
+   "explain": "readline() 每次读一行，strip() 去掉行尾换行，所以输出两行 one 和 two。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o03",
+   "type": "output",
+   "tags": [
+    "文件",
+    "readlines"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"A\\nB\\n\")\nwith open(p, encoding=\"utf-8\") as f:\n    print(f.readlines())",
+   "answer": "['A\\n', 'B\\n']",
+   "explain": "readlines() 返回列表，每个元素是一行且保留 \\n；print 列表时显示的是字符串的 repr。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o04",
+   "type": "output",
+   "tags": [
+    "文件",
+    "seek"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"abcdef\")\nwith open(p, encoding=\"utf-8\") as f:\n    f.read(2)\n    f.seek(0)\n    print(f.read(3))",
+   "answer": "abc",
+   "explain": "先读 2 个字符，seek(0) 回到开头，再读 3 个字符得到 abc。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o05",
+   "type": "output",
+   "tags": [
+    "文件",
+    "write",
+    "writelines"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    print(f.write(\"abc\"))\n    f.writelines([\"de\", \"f\\n\"])\nwith open(p, encoding=\"utf-8\") as f:\n    print(f.read(), end=\"\")",
+   "answer": "3\nabcdef",
+   "explain": "write 返回写入的字符数 3；writelines 把 de 和 f\\n 接着写，不自动加分隔符，最终是 abcdef。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o06",
+   "type": "output",
+   "tags": [
+    "异常",
+    "ZeroDivisionError",
+    "finally"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "try:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print(\"不能除以 0\")\nfinally:\n    print(\"结束\")",
+   "answer": "不能除以 0\n结束",
+   "explain": "1 / 0 抛 ZeroDivisionError，被 except 捕获；finally 不管有没有异常都会执行。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o07",
+   "type": "output",
+   "tags": [
+    "异常",
+    "ValueError",
+    "else"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "try:\n    n = int(\"abc\")\nexcept ValueError:\n    print(\"转换失败\")\nelse:\n    print(\"转换成功\")\nfinally:\n    print(\"done\")",
+   "answer": "转换失败\ndone",
+   "explain": "int(\"abc\") 抛 ValueError，else 不执行，finally 照样执行。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o08",
+   "type": "output",
+   "tags": [
+    "异常",
+    "FileNotFoundError"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"nope.txt\")\ntry:\n    open(p, encoding=\"utf-8\")\nexcept FileNotFoundError:\n    print(\"没有这个文件\")",
+   "answer": "没有这个文件",
+   "explain": "nope.txt 没有创建，以 r 模式打开抛 FileNotFoundError，被 except 捕获。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o09",
+   "type": "output",
+   "tags": [
+    "异常",
+    "IndexError",
+    "KeyError"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "try:\n    print([1, 2, 3][3])\nexcept IndexError:\n    print(\"越界\")\ntry:\n    print({\"a\": 1}[\"b\"])\nexcept KeyError:\n    print(\"没有这个键\")",
+   "answer": "越界\n没有这个键",
+   "explain": "下标 3 超出 [1, 2, 3] 的范围抛 IndexError；字典没有键 b 抛 KeyError，各被对应的 except 捕获。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o10",
+   "type": "output",
+   "tags": [
+    "文件",
+    "open",
+    "模式"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"A\")\nwith open(p, \"a\", encoding=\"utf-8\") as f:\n    f.write(\"B\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"C\")\nwith open(p, encoding=\"utf-8\") as f:\n    print(f.read())",
+   "answer": "C",
+   "explain": "w 写 A，a 追加 B 得到 AB，第二次 w 会清空原内容再写 C，所以最后只有 C。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-o11",
+   "type": "output",
+   "tags": [
+    "文件",
+    "with"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"hi\")\nprint(f.closed)\nwith open(p, encoding=\"utf-8\") as f:\n    text = f.read()\nprint(f.closed, text)",
+   "answer": "True\nTrue hi",
+   "explain": "with 块结束时自动关闭文件，所以 f.closed 是 True；文件里写的是 hi。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-f01",
+   "type": "fill",
+   "tags": [
+    "文件",
+    "readlines"
+   ],
+   "q": "把 ___ 补完整，让程序读出所有行并统计行数。",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"one\\ntwo\\nthree\\n\")\nwith open(p, encoding=\"utf-8\") as f:\n    lines = f.___()\nprint(len(lines))\nprint(lines[0].strip())",
+   "answer": "readlines",
+   "out": "3\none",
+   "explain": "readlines() 返回列表，一个元素一行，len(lines) 就是 3。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-f02",
+   "type": "fill",
+   "tags": [
+    "文件",
+    "open",
+    "模式"
+   ],
+   "q": "把 ___ 补完整（只填模式字母），让第二次写入追加在 A 后面而不是覆盖它。",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"A\\n\")\nwith open(p, \"___\", encoding=\"utf-8\") as f:\n    f.write(\"B\\n\")\nwith open(p, encoding=\"utf-8\") as f:\n    print(f.read(), end=\"\")",
+   "answer": "a",
+   "out": "A\nB",
+   "explain": "a（append）模式在文件末尾追加，原内容 A 不会被清掉。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-f03",
+   "type": "fill",
+   "tags": [
+    "异常",
+    "IndexError"
+   ],
+   "q": "把 ___ 补完整（填异常类名），让程序捕获下标越界的错误。",
+   "code": "try:\n    print([1, 2, 3][5])\nexcept ___:\n    print(\"越界了\")",
+   "answer": "IndexError",
+   "out": "越界了",
+   "explain": "列表下标超出范围抛 IndexError。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-f04",
+   "type": "fill",
+   "tags": [
+    "文件",
+    "seek"
+   ],
+   "q": "把 ___ 补完整（填方法名），让读写位置回到文件开头后再读。",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"abcdef\")\nwith open(p, encoding=\"utf-8\") as f:\n    f.___(0)\n    print(f.read(3))",
+   "answer": "seek",
+   "out": "abc",
+   "explain": "seek(0) 把读写位置移到开头，接着 read(3) 读到 abc。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-f05",
+   "type": "fill",
+   "tags": [
+    "异常",
+    "ValueError"
+   ],
+   "q": "把 ___ 补完整（填异常类名），让程序捕获 int(\"abc\") 的转换错误。",
+   "code": "try:\n    n = int(\"abc\")\nexcept ___:\n    print(\"不是整数\")\nelse:\n    print(\"是整数\")",
+   "answer": "ValueError",
+   "out": "不是整数",
+   "explain": "int(\"abc\") 抛 ValueError；出了异常就不执行 else，只走 except 分支。",
+   "ch": 11
+  },
+  {
+   "id": "ch11-f06",
+   "type": "fill",
+   "tags": [
+    "文件",
+    "read"
+   ],
+   "q": "把 ___ 补完整（填方法名），让程序读出整个文件的内容。",
+   "code": "import os, tempfile\n\np = os.path.join(tempfile.mkdtemp(), \"a.txt\")\nwith open(p, \"w\", encoding=\"utf-8\") as f:\n    f.write(\"hello\")\nwith open(p, encoding=\"utf-8\") as f:\n    print(f.___())",
+   "answer": "read",
+   "out": "hello",
+   "explain": "read() 把文件全部内容读成一个字符串。",
+   "ch": 11
+  },
+  {
+   "id": "ch12-q01",
+   "type": "choice",
+   "tags": [
+    "NumPy",
+    "导入"
+   ],
+   "q": "用 import numpy as np 导入后，下面哪种写法能创建数组？",
+   "options": [
+    "np.array([1, 2, 3])",
+    "array([1, 2, 3])",
+    "np.arr([1, 2, 3])",
+    "np.list([1, 2, 3])"
+   ],
+   "answer": 0,
+   "explain": "np.array 是创建数组的函数；只写 array 会报 NameError（除非之前单独导入过 array）。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q02",
+   "type": "choice",
+   "tags": [
+    "ndarray",
+    "dtype"
+   ],
+   "q": "ndarray 对元素的要求是？",
+   "options": [
+    "所有元素必须是同一类型",
+    "元素类型可以任意混用",
+    "只能是整数",
+    "只能是浮点数"
+   ],
+   "answer": 0,
+   "explain": "ndarray 由同质元素组成，dtype 描述所有元素统一的类型。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q03",
+   "type": "choice",
+   "tags": [
+    "ndarray",
+    "shape"
+   ],
+   "q": "b = np.array([[1, 2, 3], [4, 5, 6]])，b.shape 是？",
+   "options": [
+    "(2, 3)",
+    "(3, 2)",
+    "6",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "数组是 2 行 3 列，shape 是 (2, 3)；6 是 size。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q04",
+   "type": "choice",
+   "tags": [
+    "ndarray",
+    "维度"
+   ],
+   "q": "同一数组 b = np.array([[1, 2, 3], [4, 5, 6]])，b.ndim 是？",
+   "options": [
+    "2",
+    "3",
+    "6",
+    "(2, 3)"
+   ],
+   "answer": 0,
+   "explain": "ndim 是维数（秩），二维数组的 ndim 是 2。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q05",
+   "type": "choice",
+   "tags": [
+    "创建数组",
+    "dtype"
+   ],
+   "q": "np.zeros((2, 3)) 生成的数组默认是什么类型？",
+   "options": [
+    "int64",
+    "float64",
+    "bool",
+    "str"
+   ],
+   "answer": 1,
+   "explain": "zeros / ones 默认是 float64，所以打印出来带小数点；需要整数要写 dtype=int。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q06",
+   "type": "choice",
+   "tags": [
+    "arange",
+    "创建数组"
+   ],
+   "q": "np.arange(1, 5) 的结果是？",
+   "options": [
+    "array([1, 2, 3, 4])",
+    "array([1, 2, 3, 4, 5])",
+    "array([1, 2, 3])",
+    "array([5, 4, 3, 2, 1])"
+   ],
+   "answer": 0,
+   "explain": "arange 左闭右开，和 range 一样不包含结束值 5。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q07",
+   "type": "choice",
+   "tags": [
+    "linspace",
+    "创建数组"
+   ],
+   "q": "np.linspace(0, 1, 5) 有几个元素？",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "第三个参数就是元素个数；默认 endpoint=True，包含 0 和 1。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q08",
+   "type": "choice",
+   "tags": [
+    "数组运算",
+    "逐元素"
+   ],
+   "q": "a = np.array([1, 2, 3])，b = np.array([4, 5, 6])，a + b 的结果是？",
+   "options": [
+    "array([5, 7, 9])",
+    "array([1, 2, 3, 4, 5, 6])",
+    "array([4, 10, 18])",
+    "array([5, 5, 5])"
+   ],
+   "answer": 0,
+   "explain": "数组的 + 是逐元素相加，不是列表那样的拼接。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q09",
+   "type": "choice",
+   "tags": [
+    "广播",
+    "数组运算"
+   ],
+   "q": "np.array([[1], [2]]) + np.array([10, 20]) 的结果形状和值是？",
+   "options": [
+    "形状 (2, 2)：[[11, 21], [12, 22]]",
+    "报错，形状不同不能相加",
+    "形状 (2,)：[11, 22]",
+    "形状 (4,)：[11, 21, 12, 22]"
+   ],
+   "answer": 0,
+   "explain": "(2,1) 与 (2,) 广播成 (2,2)，每一行都加上 [10, 20]。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q10",
+   "type": "choice",
+   "tags": [
+    "切片",
+    "视图"
+   ],
+   "q": "a = np.arange(5)，s = a[1:4]，执行 s[0] = 99 之后 a 变成？",
+   "options": [
+    "array([ 0, 99, 2, 3, 4])",
+    "array([0, 1, 2, 3, 4])",
+    "array([99, 0, 2, 3, 4])",
+    "array([0, 99, 2, 3])"
+   ],
+   "answer": 0,
+   "explain": "数组的切片是视图，和原数组共享数据，改 s 会改到 a。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q11",
+   "type": "choice",
+   "tags": [
+    "聚合",
+    "axis"
+   ],
+   "q": "m = np.arange(6).reshape(2, 3)，m.sum(axis=0) 的结果是？",
+   "options": [
+    "array([3, 5, 7])",
+    "array([3, 12])",
+    "15",
+    "array([[0, 1, 2], [3, 4, 5]])"
+   ],
+   "answer": 0,
+   "explain": "axis=0 沿行方向压缩，得到每一列的和：0+3、1+4、2+5。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-q12",
+   "type": "choice",
+   "tags": [
+    "转置",
+    "reshape"
+   ],
+   "q": "m = np.arange(6).reshape(2, 3)，m.T.shape 是？",
+   "options": [
+    "(3, 2)",
+    "(2, 3)",
+    "(6,)",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "T 是转置，行列互换，形状从 (2, 3) 变成 (3, 2)。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o01",
+   "type": "output",
+   "tags": [
+    "数组运算",
+    "逐元素"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\na = np.array([1, 2, 3])\nprint(a * 2)",
+   "answer": "[2 4 6]",
+   "explain": "数组乘 2 是每个元素都乘 2。打印数组时方括号内用空格分隔，不带逗号。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o02",
+   "type": "output",
+   "tags": [
+    "切片",
+    "步长"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\na = np.arange(4)\nprint(a[::-1])",
+   "answer": "[3 2 1 0]",
+   "explain": "a[::-1] 用步长 -1 把数组倒过来。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o03",
+   "type": "output",
+   "tags": [
+    "切片",
+    "索引"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\nm = np.arange(6).reshape(2, 3)\nprint(m[1:, 1:])",
+   "answer": "[[4 5]]",
+   "explain": "行取第 1 行到最后、列取第 1 列到最后，剩下元素 4、5，组成 1×2 的数组。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o04",
+   "type": "output",
+   "tags": [
+    "布尔索引",
+    "筛选"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\na = np.array([5, 8, 3, 9])\nprint(a[a > 5])",
+   "answer": "[8 9]",
+   "explain": "条件 a > 5 选中 8 和 9。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o05",
+   "type": "output",
+   "tags": [
+    "聚合",
+    "mean"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\na = np.array([1, 2, 3, 4])\nprint(a.sum(), a.mean())",
+   "answer": "10 2.5",
+   "explain": "sum 是 10；mean 是 10/4 = 2.5，结果是浮点数。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o06",
+   "type": "output",
+   "tags": [
+    "聚合",
+    "axis"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\nm = np.array([[1, 2], [3, 4]])\nprint(m.max(axis=1))",
+   "answer": "[2 4]",
+   "explain": "axis=1 是每一行求最大值：max(1, 2)=2，max(3, 4)=4。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o07",
+   "type": "output",
+   "tags": [
+    "转置",
+    "reshape"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\na = np.arange(6).reshape(2, 3)\nprint(a.T)",
+   "answer": "[[0 3]\n [1 4]\n [2 5]]",
+   "explain": "转置后第 i 行是原数组的第 i 列。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o08",
+   "type": "output",
+   "tags": [
+    "linspace",
+    "创建数组"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\nprint(np.linspace(0, 1, 3))",
+   "answer": "[0.  0.5 1. ]",
+   "explain": "linspace(0, 1, 3) 在 0 到 1 之间均匀取 3 个数，默认包含两端。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-o09",
+   "type": "output",
+   "tags": [
+    "聚合",
+    "axis"
+   ],
+   "q": "下面这段代码输出什么？",
+   "code": "import numpy as np\na = np.arange(6).reshape(2, 3)\nprint(a.sum(axis=0))",
+   "answer": "[3 5 7]",
+   "explain": "每一列求和：0+3=3，1+4=5，2+5=7。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-f01",
+   "type": "fill",
+   "tags": [
+    "切片",
+    "步长"
+   ],
+   "q": "下面的代码想输出 [0 2 4]，把 ___ 换成什么？",
+   "code": "import numpy as np\na = np.arange(6)\nprint(a[::___])",
+   "answer": "2",
+   "out": "[0 2 4]",
+   "explain": "步长为 2，从下标 0 开始隔一个取一个。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-f02",
+   "type": "fill",
+   "tags": [
+    "ones",
+    "创建数组"
+   ],
+   "q": "补全代码，使输出是 2 行 3 列的全 1 浮点数组。",
+   "code": "import numpy as np\nprint(np.___((2, 3)))",
+   "answer": "ones",
+   "out": "[[1. 1. 1.]\n [1. 1. 1.]]",
+   "explain": "np.ones 生成全 1 的数组，默认类型 float64，所以打印时带小数点。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-f03",
+   "type": "fill",
+   "tags": [
+    "reshape",
+    "形状"
+   ],
+   "q": "补全代码，让 6 个元素变成 2 行 3 列。",
+   "code": "import numpy as np\na = np.arange(6)\nprint(a.reshape(___))",
+   "answer": [
+    "(2, 3)",
+    "-1, 3"
+   ],
+   "out": "[[0 1 2]\n [3 4 5]]",
+   "explain": "6 个元素排成 2 行 3 列；-1 表示这一维由 NumPy 自动算出来，所以 -1, 3 也可以。",
+   "ch": 12
+  },
+  {
+   "id": "ch12-f04",
+   "type": "fill",
+   "tags": [
+    "聚合",
+    "axis"
+   ],
+   "q": "补全代码，使输出为 [4 6]（每一列的和）。",
+   "code": "import numpy as np\nm = np.array([[1, 2], [3, 4]])\nprint(m.___(axis=0))",
+   "answer": "sum",
+   "out": "[4 6]",
+   "explain": "axis=0 按列求和：1+3=4，2+4=6。",
+   "ch": 12
+  },
+  {
+   "id": "ch13-q01",
+   "type": "choice",
+   "tags": [
+    "Matplotlib",
+    "pyplot"
+   ],
+   "q": "在 Matplotlib 里画图，最常用的导入语句是？",
+   "options": [
+    "import matplotlib.pyplot as plt",
+    "import pyplot as plt",
+    "from matplotlib import plt",
+    "import plt"
+   ],
+   "answer": 0,
+   "explain": "pyplot 是 matplotlib 的绘图子模块，惯用别名 plt，所以是 import matplotlib.pyplot as plt。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q02",
+   "type": "choice",
+   "tags": [
+    "Matplotlib",
+    "show"
+   ],
+   "q": "plt.show() 的作用是？",
+   "options": [
+    "把当前图形保存成图片文件",
+    "把图显示出来（弹出绘图窗口）",
+    "清空当前画布",
+    "生成一张数据表格"
+   ],
+   "answer": 1,
+   "explain": "show() 负责把图显示出来；保存图片是 savefig()，清空画布是 clf()。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q03",
+   "type": "choice",
+   "tags": [
+    "plot",
+    "坐标轴"
+   ],
+   "q": "执行 plt.plot([1, 2, 3])（只给一组数据）时，横坐标 x 默认取什么？",
+   "options": [
+    "[1, 2, 3]",
+    "[0, 1, 2]",
+    "[0, 1, 2, 3]",
+    "必须同时给 x，否则报错"
+   ],
+   "answer": 1,
+   "explain": "只给一组数据时把它当作 y，x 默认取 0 到 n-1；这里 n=3，所以 x 是 0、1、2。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q04",
+   "type": "choice",
+   "tags": [
+    "颜色",
+    "plot"
+   ],
+   "q": "plt.plot(x, y, \"ro--\") 中，字符 r 表示什么？",
+   "options": [
+    "红色",
+    "虚线",
+    "圆点标记",
+    "点线"
+   ],
+   "answer": 0,
+   "explain": "格式字符串里 r 是红色、o 是圆点标记、-- 是虚线，三部分各管一件事。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q05",
+   "type": "choice",
+   "tags": [
+    "标记",
+    "plot"
+   ],
+   "q": "格式字符串 \"bs-\" 里，字符 s 表示什么？",
+   "options": [
+    "实线",
+    "方块形标记",
+    "散点图",
+    "蓝色"
+   ],
+   "answer": 1,
+   "explain": "s 是方形（square）标记；b 是蓝色，- 是实线。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q06",
+   "type": "choice",
+   "tags": [
+    "线型",
+    "plot"
+   ],
+   "q": "下面哪个线型字符表示虚线？",
+   "options": [
+    "-",
+    "--",
+    ":",
+    "-."
+   ],
+   "answer": 1,
+   "explain": "- 是实线，-- 是虚线，: 是点线，-. 是点划线。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q07",
+   "type": "choice",
+   "tags": [
+    "线型",
+    "标记"
+   ],
+   "q": "plt.plot(x, y, \"g^:\") 画出来的曲线是什么样？",
+   "options": [
+    "绿色、三角形标记、点线",
+    "绿色、圆点标记、虚线",
+    "蓝色、三角形标记、点线",
+    "绿色、星形标记、点划线"
+   ],
+   "answer": 0,
+   "explain": "g 绿色、^ 上三角标记、: 点线。格式字符串里三部分的顺序可以互换。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q08",
+   "type": "choice",
+   "tags": [
+    "标题",
+    "坐标轴"
+   ],
+   "q": "想给图加一个标题，用哪个函数？",
+   "options": [
+    "plt.xlabel()",
+    "plt.title()",
+    "plt.name()",
+    "plt.heading()"
+   ],
+   "answer": 1,
+   "explain": "title() 设图标题；xlabel()、ylabel() 设坐标轴标签。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q09",
+   "type": "choice",
+   "tags": [
+    "坐标轴",
+    "xlabel"
+   ],
+   "q": "给 x 轴加上标签 \"时间(s)\"，正确写法是？",
+   "options": [
+    "plt.xlabel(\"时间(s)\")",
+    "plt.title(\"时间(s)\")",
+    "plt.xticks(\"时间(s)\")",
+    "plt.ylabel(\"时间(s)\")"
+   ],
+   "answer": 0,
+   "explain": "xlabel 设 x 轴标签，ylabel 设 y 轴标签；xticks 是设刻度位置的。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q10",
+   "type": "choice",
+   "tags": [
+    "图例",
+    "legend"
+   ],
+   "q": "添加图例用哪个函数？",
+   "options": [
+    "plt.legend()",
+    "plt.lebel()",
+    "plt.label()",
+    "plt.key()"
+   ],
+   "answer": 0,
+   "explain": "legend() 添加图例。常见写法：plot 里写 label=\"y1=x\" 再 plt.legend()，或 plt.legend([\"y1=x\", \"y2=2x\"]) 直接给标签列表。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q11",
+   "type": "choice",
+   "tags": [
+    "subplot",
+    "子图"
+   ],
+   "q": "plt.subplot(2, 3, 4) 表示什么？",
+   "options": [
+    "总共有 2×3 块子图，现在在第 4 块上画",
+    "总共有 3×2 块子图，现在在第 4 块上画",
+    "总共有 2×4 块子图，现在在第 3 块上画",
+    "要画 2×3×4=24 条曲线"
+   ],
+   "answer": 0,
+   "explain": "subplot(行数, 列数, 编号)：编号从 1 开始，按从左到右、从上到下的顺序数。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q12",
+   "type": "choice",
+   "tags": [
+    "柱状图",
+    "bar"
+   ],
+   "q": "plt.bar(x, height) 用来画什么图？",
+   "options": [
+    "折线图",
+    "柱状图",
+    "散点图",
+    "饼图"
+   ],
+   "answer": 1,
+   "explain": "bar 画竖向柱状图，barh 画横向柱状图。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q13",
+   "type": "choice",
+   "tags": [
+    "散点图",
+    "scatter"
+   ],
+   "q": "要画散点图（只显示点、不连线），应该用哪个函数？",
+   "options": [
+    "plt.plot(x, y)",
+    "plt.bar(x, y)",
+    "plt.scatter(x, y)",
+    "plt.pie(x, y)"
+   ],
+   "answer": 2,
+   "explain": "scatter(x, y) 画散点图；plot(x, y) 默认会用线把点连起来。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q14",
+   "type": "choice",
+   "tags": [
+    "饼图",
+    "pie"
+   ],
+   "q": "饼图 plt.pie(...) 里，autopct='%.2f%%' 的作用是？",
+   "options": [
+    "让扇区散开",
+    "在每块扇区上显示百分比（保留两位小数）",
+    "设置每块扇区的文字标签",
+    "设置饼图的半径"
+   ],
+   "answer": 1,
+   "explain": "autopct 控制百分比显示格式，%% 输出一个百分号；标签用 labels，扇区离开圆心用 explode。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q15",
+   "type": "choice",
+   "tags": [
+    "饼图",
+    "pie"
+   ],
+   "q": "饼图里想让某一块扇区离开圆心、突出显示，应该传哪个参数？",
+   "options": [
+    "labels",
+    "explode",
+    "autopct",
+    "bins"
+   ],
+   "answer": 1,
+   "explain": "explode 里对应位置写小数（如 0.1），那块扇区就往外移一点，例如 (0, 0.1, 0, 0)。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q16",
+   "type": "choice",
+   "tags": [
+    "保存图片",
+    "savefig"
+   ],
+   "q": "把画好的图保存成图片文件，用哪个函数？",
+   "options": [
+    "plt.show(\"a.png\")",
+    "plt.savefig(\"a.png\")",
+    "plt.write(\"a.png\")",
+    "plt.image(\"a.png\")"
+   ],
+   "answer": 1,
+   "explain": "savefig(\"a.png\") 把当前图形保存到当前目录；一般写在 show() 之前。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q17",
+   "type": "choice",
+   "tags": [
+    "坐标轴",
+    "axis"
+   ],
+   "q": "plt.axis(\"scaled\") 的作用是？",
+   "options": [
+    "让 x 轴和 y 轴按实际比例显示（等比例）",
+    "把纵轴改成对数刻度",
+    "只画坐标轴、不画数据",
+    "修改图的标题"
+   ],
+   "answer": 0,
+   "explain": "PPT 第 10 页用它让横轴、纵轴的单位长度一样，这样角度和形状才不变形。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q18",
+   "type": "choice",
+   "tags": [
+    "坐标轴",
+    "xlim"
+   ],
+   "q": "把 x 轴的显示范围设成 0 到 10，正确写法是？",
+   "options": [
+    "plt.xlim(0, 10)",
+    "plt.ylim(0, 10)",
+    "plt.xticks(0, 10)",
+    "plt.axis(0, 10)"
+   ],
+   "answer": 0,
+   "explain": "xlim(下限, 上限) 设 x 轴范围，ylim 设 y 轴范围。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q19",
+   "type": "choice",
+   "tags": [
+    "坐标轴",
+    "刻度"
+   ],
+   "q": "plt.yticks([5, 10, 15], [\"a\", \"b\", \"c\"]) 的作用是？",
+   "options": [
+    "把 y 轴范围设成 5 到 15",
+    "在 y=5、10、15 的位置放刻度，并把这些刻度标成 a、b、c",
+    "在坐标 (5, a) 处写文字",
+    "给 y 轴加标题"
+   ],
+   "answer": 1,
+   "explain": "yticks(刻度位置, 刻度标签)：两个列表的个数要一样，5 对应 a、10 对应 b、15 对应 c。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q20",
+   "type": "choice",
+   "tags": [
+    "中文显示",
+    "字体"
+   ],
+   "q": "plt.title(\"坐标系标题\") 里的中文显示成方框，PPT 里给出的解决办法是？",
+   "options": [
+    "把标题改成英文",
+    "设置中文字体，例如 matplotlib.rcParams['font.family']='kaiti'，或在 title 里加 fontproperties 参数",
+    "加上 plt.show()",
+    "把 title 换成 text"
+   ],
+   "answer": 1,
+   "explain": "默认字体里没有中文，要设中文字体或给这段文字单独指定 fontproperties。字体必须是电脑上装了的。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q21",
+   "type": "choice",
+   "tags": [
+    "文字",
+    "text"
+   ],
+   "q": "plt.text(4, 2, \"TEXT\") 的作用是？",
+   "options": [
+    "在坐标 (4, 2) 处写上文字 TEXT",
+    "把 x 轴范围设成 4、y 轴范围设成 2",
+    "在 (4, 2) 处画一个点",
+    "把图的标题设成 TEXT"
+   ],
+   "answer": 0,
+   "explain": "text(x, y, 字符串) 在数据坐标 (x, y) 的位置写字。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q22",
+   "type": "choice",
+   "tags": [
+    "plot",
+    "多条曲线"
+   ],
+   "q": "在同一个坐标系里画三条线，下面哪种写法是对的？",
+   "options": [
+    "plt.plot(x, y1, \"ro--\", x, y2, \"gv:\", x, y3, \"bs-\")",
+    "plt.plot(x, y1, y2, y3)",
+    "plt.plot([x, y1, y2, y3])",
+    "同一张图只能调用一次 plot()，三条线没法画在一起"
+   ],
+   "answer": 0,
+   "explain": "一个 plot() 可以按 x1, y1, 格式, x2, y2, 格式… 的顺序接着写；也可以多次调用 plot()，多次调用会画在同一个坐标系里。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q23",
+   "type": "choice",
+   "tags": [
+    "直方图",
+    "hist"
+   ],
+   "q": "plt.hist(data, bins=5) 画的是什么？",
+   "options": [
+    "把数据分成 5 个区间，统计每个区间里有多少个数（直方图）",
+    "画 5 条折线",
+    "画 5 个饼图",
+    "把数据排序后取前 5 个"
+   ],
+   "answer": 0,
+   "explain": "hist 是直方图，用来看数据分布；bins=5 表示分成 5 个区间，柱子高度是区间里的个数。",
+   "ch": 13
+  },
+  {
+   "id": "ch13-q24",
+   "type": "choice",
+   "tags": [
+    "图例",
+    "legend"
+   ],
+   "q": "用 plt.legend([\"y1\", \"y2\", \"y3\"]) 直接给标签时，列表顺序要跟什么一致？",
+   "options": [
+    "和画线的顺序一致",
+    "和 y 值从小到大排序后的顺序一致",
+    "和 x 轴刻度顺序相反",
+    "随便什么顺序都可以"
+   ],
+   "answer": 0,
+   "explain": "legend 的标签是按列表顺序依次配给各条线的，所以要和画线的先后顺序一致；在 plot 里写 label 再 legend() 更不容易配错。",
+   "ch": 13
+  }
+ ]
+}
