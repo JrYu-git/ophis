@@ -335,4 +335,137 @@ QUESTIONS = [
      "answer": "keys",
      "out": "['a', 'b']",
      "explain": "d.keys() 给出所有键，sorted() 把它们排序成列表；直接 sorted(d) 效果一样。"},
+    # ---------------- 新增选择题 ----------------
+    {"id": "ch7-q13", "type": "choice", "tags": ["字典", "默认值"],
+     "q": "d = {\"a\": 1}，执行 d.setdefault(\"b\", 2) 之后，d 是什么，返回值又是什么？",
+     "options": ["d 变成 {'a': 1, 'b': 2}，返回 2", "d 不变，返回 2", "d 变成 {'a': 1, 'b': 2}，返回 None",
+                 "报 KeyError"], "answer": 0,
+     "explain": "setdefault 在键不存在时会新增这个条目并返回该值；键已存在时只返回原值，不会修改字典。"},
+    {"id": "ch7-q14", "type": "choice", "tags": ["字典", "推导式"],
+     "q": "表达式 {x: x * x for x in range(1, 4)} 的结果是？",
+     "options": ["{1: 1, 2: 4, 3: 9}", "[1, 4, 9]", "{1: 1, 2: 2, 3: 3}", "{1: 1, 4: 2, 9: 3}"],
+     "answer": 0,
+     "explain": "字典推导式写成 {键表达式: 值表达式 for 变量 in 序列}；x 依次取 1、2、3，键是 x、值是 x*x。"},
+    {"id": "ch7-q15", "type": "choice", "tags": ["字典", "嵌套"],
+     "q": "d = {\"Tom\": {\"age\": 18, \"score\": 90}}，要取出 Tom 的成绩，正确写法是？",
+     "options": ["d[\"Tom\"][\"score\"]", "d[\"score\"]", "d[\"Tom\"].score", "d.Tom.score"], "answer": 0,
+     "explain": "嵌套字典要一层一层用键取：先 d[\"Tom\"] 得到内层字典，再 [\"score\"] 取出成绩。"},
+    {"id": "ch7-q16", "type": "choice", "tags": ["字典", "合并"],
+     "q": "PPT 例 5-4 把 dicAreas 和 dicCapitals 合并成 dicCountries，写法是 "
+        "dicCountries[k] = (dicAreas[k], dicCapitals[k])。这样得到的每个条目的值是？",
+     "options": ["一个二元组，第一个元素是面积、第二个是首都", "一个列表", "两个独立的条目", "一个字符串"],
+     "answer": 0,
+     "explain": "括号里用逗号隔开就是元组。这个做法不增加条目数，而是把同一个键对应的两个值合成一个二元组。"},
+    {"id": "ch7-q17", "type": "choice", "tags": ["字典", "遍历"],
+     "q": "关于 d.values()，下面说法正确的是？",
+     "options": ["可以拿到所有值，但没法从值反查它对应的键", "可以拿到所有键",
+                 "可以按值排序并直接修改字典", "返回的是字典的副本，修改它等于修改字典"], "answer": 0,
+     "explain": "字典只提供从键到值的单向映射；values() 只有值，反查不到键。要键值一起处理请用 items()。"},
+    {"id": "ch7-q18", "type": "choice", "tags": ["字典", "默认值"],
+     "q": "d.get(\"x\", 0) 和 d.setdefault(\"x\", 0) 的区别是？",
+     "options": ["get 不新增条目，setdefault 会在键 x 不存在时新增 x: 0", "两者完全一样",
+                 "setdefault 只读，get 会新增条目", "get 找不到就报 KeyError"], "answer": 0,
+     "explain": "两个方法都能给出默认值，但 get 只读；setdefault 在键不存在时还会把 键: 默认值 加进字典。"},
+    # ---------------- 新增读代码写输出 ----------------
+    {"id": "ch7-o10", "type": "output", "tags": ["字典", "推导式"],
+     "q": "下面这段代码输出什么？",
+     "code": "squares = {x: x * x for x in range(1, 4)}\nprint(squares)",
+     "answer": "{1: 1, 2: 4, 3: 9}",
+     "explain": "字典推导式先算出 键: 值 再依次放进字典，range(1, 4) 是 1、2、3。"},
+    {"id": "ch7-o11", "type": "output", "tags": ["字典", "默认值"],
+     "q": "下面这段代码输出什么？",
+     "code": "d = {\"a\": 1}\nprint(d.setdefault(\"b\", 2))\nprint(d.setdefault(\"a\", 99))\nprint(d)",
+     "answer": "2\n1\n{'a': 1, 'b': 2}",
+     "explain": "第一次 b 不存在，新增 b: 2 并返回 2；第二次 a 已存在，返回原来的 1，不会被 99 覆盖。"},
+    {"id": "ch7-o12", "type": "output", "tags": ["字典", "删除"],
+     "q": "下面这段代码输出什么？",
+     "code": "d = {\"a\": 1, \"b\": 2, \"c\": 3}\nprint(d.popitem())\nprint(d)",
+     "answer": "('c', 3)\n{'a': 1, 'b': 2}",
+     "explain": "Python 3.7 及以后，popitem() 删除并返回最后一个条目，以二元组形式给出；所以先拿到 ('c', 3)。"},
+    {"id": "ch7-o13", "type": "output", "tags": ["字典", "嵌套"],
+     "q": "下面这段代码输出什么？",
+     "code": "students = {\"Tom\": {\"score\": 90}, \"Amy\": {\"score\": 85}}\n"
+             "for name, info in students.items():\n    print(name, info[\"score\"])",
+     "answer": "Tom 90\nAmy 85",
+     "explain": "外层 items() 给出姓名和内层字典；再用 [\"score\"] 从内层字典里取成绩。"},
+    {"id": "ch7-o14", "type": "output", "tags": ["字典", "合并"],
+     "q": "下面这段代码输出什么？",
+     "code": "dicAreas = {\"中国\": 960.1, \"美国\": 937.3}\n"
+             "dicCapitals = {\"中国\": \"北京\", \"美国\": \"华盛顿\"}\n"
+             "dicCountries = {}\n"
+             "for k in dicAreas:\n"
+             "    dicCountries[k] = (dicAreas[k], dicCapitals[k])\n"
+             "print(dicCountries[\"中国\"])\n"
+             "print(len(dicCountries))",
+     "answer": "(960.1, '北京')\n2",
+     "explain": "例 5-4：每个键的值变成 (面积, 首都) 的二元组；条目数还是 2，没有增加条目。"},
+    {"id": "ch7-o15", "type": "output", "tags": ["字典", "作业"],
+     "q": "下面这段代码输出什么？",
+     "code": "scores = {\"张三\": 85, \"李四\": 92, \"王五\": 78, \"赵六\": 92, \"钱七\": 65}\n"
+             "avg = sum(scores.values()) / len(scores)\n"
+             "top = max(scores.values())\n"
+             "names = [k for k, v in scores.items() if v == top]\n"
+             "passed = [v for v in scores.values() if v >= 60]\n"
+             "print(round(avg, 2))\n"
+             "print(top, names)\n"
+             "print(len(passed), len(scores) - len(passed))",
+     "answer": "82.4\n92 ['李四', '赵六']\n5 0",
+     "explain": "作业 2：values() 求和再除以人数得平均分；max 找最高分，再用列表生成式找出所有并列的人；"
+                "最后统计及格和不及格人数。"},
+    {"id": "ch7-o16", "type": "output", "tags": ["字典", "作业"],
+     "q": "下面这段代码输出什么？",
+     "code": "text = \"the quick brown fox jumps over the lazy dog the fox\"\n"
+             "words = text.lower().split()\n"
+             "counts = {}\n"
+             "for w in words:\n"
+             "    counts[w] = counts.get(w, 0) + 1\n"
+             "print(counts)\n"
+             "print(max(counts.values()), [w for w, n in counts.items() if n == max(counts.values())])\n"
+             "print(sorted(w for w, n in counts.items() if n == 1))",
+     "answer": "{'the': 3, 'quick': 1, 'brown': 1, 'fox': 2, 'jumps': 1, 'over': 1, 'lazy': 1, 'dog': 1}\n"
+               "3 ['the']\n['brown', 'dog', 'jumps', 'lazy', 'over', 'quick']",
+     "explain": "作业 3：split() 按空格切词、lower() 统一小写；get 统计词频；max 取最高次数，"
+                "再遍历 items 找出所有出现最多的词，出现一次的词也用同样方式筛出来。"},
+    # ---------------- 新增填空题 ----------------
+    {"id": "ch7-f07", "type": "fill", "tags": ["字典", "默认值"],
+     "q": "把 ___ 补完整，键 b 不存在时新增条目 b: 2 并返回 2。",
+     "code": "d = {\"a\": 1}\nprint(d.___(\"b\", 2))\nprint(d)",
+     "answer": "setdefault",
+     "out": "2\n{'a': 1, 'b': 2}",
+     "explain": "setdefault(键, 默认值)：键不存在时新增这个条目并返回默认值；键已存在时只返回原值。"},
+    {"id": "ch7-f08", "type": "fill", "tags": ["字典", "推导式"],
+     "q": "把 ___ 补完整，用字典推导式生成 1~3 的平方字典。",
+     "code": "d = {x: ___ for x in range(1, 4)}\nprint(d)",
+     "answer": "x * x",
+     "out": "{1: 1, 2: 4, 3: 9}",
+     "explain": "冒号前是键 x，冒号后是值 x*x；for 后面的 range(1, 4) 只给出 1、2、3。"},
+    {"id": "ch7-f09", "type": "fill", "tags": ["字典", "求和"],
+     "q": "把 ___ 补完整，求出字典里所有值的和。",
+     "code": "d = {\"a\": 1, \"b\": 2, \"c\": 3}\nprint(sum(d.___()))",
+     "answer": "values",
+     "out": "6",
+     "explain": "d.values() 给出所有值，sum() 把它们加起来得 6；d.keys() 求的是键的和。"},
+    {"id": "ch7-f10", "type": "fill", "tags": ["字典", "嵌套"],
+     "q": "把 ___ 补完整，取出 Tom 的年龄。",
+     "code": "d = {\"Tom\": {\"age\": 18}}\nprint(d[\"Tom\"][\"___\"])",
+     "answer": "age",
+     "out": "18",
+     "explain": "先 d[\"Tom\"] 得到内层字典 {\"age\": 18}，再用 [\"age\"] 取出 18。"},
+    {"id": "ch7-f11", "type": "fill", "tags": ["字典", "删除"],
+     "q": "把 ___ 补完整，删除并返回最后一个条目。",
+     "code": "d = {\"a\": 1, \"b\": 2}\nprint(d.___())",
+     "answer": "popitem",
+     "out": "('b', 2)",
+     "explain": "popitem() 不带参数，删除并返回最后一个条目，返回的是 (键, 值) 元组。"},
+    {"id": "ch7-f12", "type": "fill", "tags": ["字典", "合并"],
+     "q": "把 ___ 补完整，把面积字典和首都字典按同一个键合并成 (面积, 首都) 二元组。",
+     "code": "dicAreas = {\"中国\": 960.1}\n"
+             "dicCapitals = {\"中国\": \"北京\"}\n"
+             "dicCountries = {}\n"
+             "for k in dicAreas:\n"
+             "    dicCountries[k] = (dicAreas[k], ___)\n"
+             "print(dicCountries)",
+     "answer": "dicCapitals[k]",
+     "out": "{'中国': (960.1, '北京')}",
+     "explain": "例 5-4：两个字典同一个键的值合成一个元组，左右两个值都要取出来；条目数不变，只是值变成了两个。"},
 ]

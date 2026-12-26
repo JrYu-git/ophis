@@ -328,4 +328,130 @@ QUESTIONS = [
      "code": "def total(___nums):\n    return sum(nums)\n\nprint(total(1, 2, 3))",
      "answer": "*", "out": "6",
      "explain": "形参前加 *，就能把任意多个位置参数收进一个元组 nums，sum(nums) 再把它们加起来。"},
+    # ---------------- 新增：选择题 ----------------
+    {"id": "ch10-q15", "type": "choice", "tags": ["作用域", "形参"],
+     "q": "全局有 x = 10，函数定义 def f(x): print(x)。调用 f(7) 时输出什么？",
+     "options": ["7", "10", "17", "报错"], "answer": 0,
+     "explain": "形参 x 也是局部变量，调用时被传入的 7 赋值；局部变量和全局变量同名时局部优先，"
+                "所以输出 7，全局的 x 仍是 10。"},
+    {"id": "ch10-q16", "type": "choice", "tags": ["综合", "词频"],
+     "q": "统计英文文本的词频之前，先用 lower() 把文本统一成小写，主要是为什么？",
+     "options": ["让程序跑得更快", "把 Dream 和 dream 当成同一个单词计数",
+                 "去掉标点符号", "把单词按字母顺序排序"], "answer": 1,
+     "explain": "Python 区分大小写，\"Dream\" 和 \"dream\" 会被当成两个不同的键；先 lower() 再分词，"
+                "同一个词的不同大小写写法才能合并计数。"},
+    {"id": "ch10-q17", "type": "choice", "tags": ["综合", "zip"],
+     "q": "list(zip(\"ab\", \"xy\")) 的结果是什么？",
+     "options": ["[\"a\", \"b\", \"x\", \"y\"]", "[(\"a\", \"x\"), (\"b\", \"y\")]",
+                 "[\"ax\", \"by\"]", "报错"], "answer": 1,
+     "explain": "zip 把两个序列相同位置的元素配成元组，a 配 x、b 配 y；打字测试里就是用 zip "
+                "把原字符串和输入逐位对齐再比较。"},
+    {"id": "ch10-q18", "type": "choice", "tags": ["综合", "筛选"],
+     "q": "成绩表里 all(m >= 85 for m in marks) 什么时候为 True？",
+     "options": ["只要有一门成绩 ≥ 85", "三门成绩全部 ≥ 85",
+                 "三门成绩的平均分 ≥ 85", "成绩列表不为空"], "answer": 1,
+     "explain": "all() 要求括号里每个结果都是 True，只要出现一门低于 85 就返回 False，"
+                "所以它表示“每门成绩都 ≥ 85”。"},
+    {"id": "ch10-q19", "type": "choice", "tags": ["递归", "形参"],
+     "q": "递归求 fact(3) 时会依次调用 fact(3)、fact(2)、fact(1)。这三层调用里的形参 n 是同一个变量吗？",
+     "options": ["是同一个变量，后一层会改掉前一层", "不是，每次函数调用都会创建自己独立的一份形参 n",
+                 "只有 fact(1) 有自己的 n", "形参 n 是全局变量"], "answer": 1,
+     "explain": "每调用一次函数就新建一个栈帧，形参和局部变量都是这次调用私有的；fact(3) 里的 n 一直是 3，"
+                "fact(2) 里是 2，互不影响。"},
+    {"id": "ch10-q20", "type": "choice", "tags": ["作用域", "global"],
+     "q": "函数里只是读取全局变量 x 的值，不修改它，需不需要写 global x？",
+     "options": ["必须先写 global x 才能读", "不需要，直接读就行",
+                 "只有读整数时不需要", "只有函数没有参数时不需要"], "answer": 1,
+     "explain": "只读全局变量不用写 global，Python 会沿作用域向外找到它；只有想在函数里给 x 重新赋值时，"
+                "才需要先写 global x 声明改的是全局那个 x。"},
+    {"id": "ch10-q21", "type": "choice", "tags": ["递归", "阶乘"],
+     "q": "按 fact(n) = n * fact(n-1) 的写法递归求 fact(4)，一共会调用几次 fact（算上最外层那一次）？",
+     "options": ["3 次", "4 次", "5 次", "24 次"], "answer": 1,
+     "explain": "调用链是 fact(4) → fact(3) → fact(2) → fact(1)，fact(1) 触发终止条件不再往下调，"
+                "所以共 4 次。"},
+    # ---------------- 新增：读代码写输出 ----------------
+    {"id": "ch10-o10", "type": "output", "tags": ["综合", "平均值"],
+     "q": "下面这段代码输出什么？",
+     "code": "def above_average(*nums):\n    avg = sum(nums) / len(nums)\n"
+             "    above = tuple(x for x in nums if x > avg)\n    return (avg,) + above\n\n"
+             "print(above_average(2, 4, 6, 8, 10))",
+     "answer": "(6.0, 8, 10)",
+     "explain": "平均值是 30 / 5 = 6.0；严格大于 6.0 的是 8 和 10。(avg,) 后面拼上这两个数，"
+                "返回元组 (6.0, 8, 10)。"},
+    {"id": "ch10-o11", "type": "output", "tags": ["综合", "打字测试"],
+     "q": "下面这段代码输出什么？",
+     "code": "origin = \"recursion\"\nuser = \"recursiom\"\n"
+             "right = sum(1 for a, b in zip(origin, user) if a == b)\n"
+             "print(\"%.1f%%\" % (right / len(origin) * 100))",
+     "answer": "88.9%",
+     "explain": "两个字符串长度都是 9，只有最后一位 n 和 m 不同，正确 8 位；8 / 9 × 100 ≈ 88.9，"
+                "%.1f%% 保留一位小数并输出百分号。"},
+    {"id": "ch10-o12", "type": "output", "tags": ["综合", "词频"],
+     "q": "下面这段代码输出什么？",
+     "code": "text = \"The cat and the hat! The cat sat.\"\ntext = text.lower()\n"
+             "for ch in \"!.\":\n    text = text.replace(ch, \"\")\n"
+             "words = [w for w in text.split() if w not in (\"the\", \"and\")]\n"
+             "freq = {}\nfor w in words:\n    freq[w] = freq.get(w, 0) + 1\n"
+             "top = sorted(freq.items(), key=lambda kv: (-kv[1], kv[0]))[:2]\n"
+             "for w, c in top:\n    print(w, c)",
+     "answer": "cat 2\nhat 1",
+     "explain": "先统一小写、去掉 ! 和 .，剩下 the cat and the hat the cat sat；去掉 the、and 后是 "
+                "cat、hat、cat、sat。cat 出现 2 次排第一，hat 和 sat 都是 1 次，按字母顺序 hat 排在前。"},
+    {"id": "ch10-o13", "type": "output", "tags": ["综合", "作业"],
+     "q": "下面这段代码输出什么？",
+     "code": "scores = {\"01\": [67, 88, 45], \"02\": [97, 68, 85], "
+             "\"03\": [97, 98, 95], \"04\": [67, 48, 45]}\n"
+             "print([sid for sid, marks in scores.items() if all(m >= 85 for m in marks)])\n"
+             "print(sorted(scores, key=lambda sid: sum(scores[sid])))",
+     "answer": "['03']\n['04', '01', '02', '03']",
+     "explain": "只有 03 的三门成绩 97、98、95 全部 ≥ 85。总分依次为 01:200、02:250、03:290、04:160，"
+                "按总分升序是 04、01、02、03。"},
+    {"id": "ch10-o14", "type": "output", "tags": ["global", "作用域"],
+     "q": "下面这段代码输出什么？",
+     "code": "count = 0\n\ndef add():\n    global count\n    count += 1\n\n"
+             "def show():\n    print(count)\n\nadd()\nadd()\nshow()\nprint(count)",
+     "answer": "2\n2",
+     "explain": "add 里用 global count 改的是全局的 count，两次调用后变成 2；show 读的也是全局 count，"
+                "外面打印的同样是这个 2。"},
+    # ---------------- 新增：填空题 ----------------
+    {"id": "ch10-f08", "type": "fill", "tags": ["综合", "平均值"],
+     "q": "补上计算平均值需要的部分，让代码输出 (3.0, 4, 5)。",
+     "code": "def above_average(*nums):\n    avg = sum(nums) / ___\n"
+             "    above = tuple(x for x in nums if x > avg)\n    return (avg,) + above\n\n"
+             "print(above_average(1, 2, 3, 4, 5))",
+     "answer": "len(nums)", "out": "(3.0, 4, 5)",
+     "explain": "平均值 = 总和 ÷ 个数，nums 是元组，个数是 len(nums)；15 / 5 = 3.0，"
+                "大于 3.0 的是 4 和 5。"},
+    {"id": "ch10-f09", "type": "fill", "tags": ["综合", "打字测试"],
+     "q": "补上判断字符是否相同的条件，让代码输出 88.9%。",
+     "code": "origin = \"recursion\"\nuser = \"recursiom\"\n"
+             "right = sum(1 for a, b in zip(origin, user) if ___)\n"
+             "print(\"%.1f%%\" % (right / len(origin) * 100))",
+     "answer": ["a == b", "a==b"], "out": "88.9%",
+     "explain": "zip 把两个字符串同一位置上的字符配成 (a, b)，只有 a == b 才算对。9 位里对了 8 位，"
+                "所以准确率是 88.9%。"},
+    {"id": "ch10-f10", "type": "fill", "tags": ["综合", "词频"],
+     "q": "补上统一大小写的那一步，让代码输出 ('cat', 1)。",
+     "code": "text = \"The Cat! The hat.\"\ntext = ___\n"
+             "for ch in \"!.\":\n    text = text.replace(ch, \"\")\n"
+             "words = [w for w in text.split() if w != \"the\"]\n"
+             "freq = {}\nfor w in words:\n    freq[w] = freq.get(w, 0) + 1\n"
+             "print(sorted(freq.items(), key=lambda kv: (-kv[1], kv[0]))[0])",
+     "answer": "text.lower()", "out": "('cat', 1)",
+     "explain": "text.lower() 把大写字母都转成小写，The 变成 the 后才能被 w != \"the\" 过滤掉；"
+                "剩下 cat 和 hat 各出现 1 次，按字母顺序 cat 排在前。"},
+    {"id": "ch10-f11", "type": "fill", "tags": ["递归", "斐波那契"],
+     "q": "补上斐波那契的递归步骤，让 fibo(7) 输出 13。",
+     "code": "def fibo(n):\n    if n <= 2:\n        return 1\n"
+             "    return fibo(n - 1) + ___\n\nprint(fibo(7))",
+     "answer": ["fibo(n - 2)", "fibo(n-2)"], "out": "13",
+     "explain": "第 n 项等于前两项之和，所以递归步骤是 fibo(n - 1) + fibo(n - 2)；n ≤ 2 时直接返回 1。"},
+    {"id": "ch10-f12", "type": "fill", "tags": ["综合", "排序"],
+     "q": "补上 sorted 的 key 函数，让学生按总分升序排列。",
+     "code": "scores = {\"01\": [67, 88, 45], \"02\": [97, 68, 85], "
+             "\"03\": [97, 98, 95], \"04\": [67, 48, 45]}\n"
+             "print(sorted(scores, key=lambda sid: ___))",
+     "answer": "sum(scores[sid])", "out": "['04', '01', '02', '03']",
+     "explain": "sorted 会依次把每个学号传给 key 函数，返回该学号的总分；按总分从小到大排，"
+                "所以是 04、01、02、03。"},
 ]

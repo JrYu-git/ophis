@@ -454,4 +454,157 @@ print(count)''',
 print(list(filter(lambda x: ___, nums)))''',
      "answer": "x < 0", "out": "[-7, -1, -9]",
      "explain": "lambda x: x < 0 对每个元素判断是否为负数，filter 只保留返回 True 的元素。"},
+    # ---------------- 新增选择题 ----------------
+    {"id": "ch9-q16", "type": "choice", "tags": ["函数", "关键字参数"],
+     "q": "定义 def describe_pet(animal_type, pet_name) 后，调用 describe_pet(animal_type='cat', name='harry') 会怎样？",
+     "options": ["正常执行，参数按位置对应",
+                 "抛 TypeError，提示 unexpected keyword argument 'name'",
+                 "抛 SyntaxError",
+                 "自动把 'harry' 传给 pet_name"], "answer": 1,
+     "explain": "关键字参数的参数名必须和定义时的形参名一致；name 不是形参名，Python 会报 unexpected keyword argument。"},
+    {"id": "ch9-q17", "type": "choice", "tags": ["函数", "关键字参数"],
+     "q": "下面哪个调用会报 SyntaxError？",
+     "options": ["describe_pet('cat', 'harry')",
+                 "describe_pet(animal_type='cat', pet_name='harry')",
+                 "describe_pet('cat', pet_name='harry')",
+                 "describe_pet(animal_type='cat', 'harry')"], "answer": 3,
+     "explain": "位置参数必须写在关键字参数前面；最后一种把位置实参 'harry' 放在了关键字参数后面，所以是语法错误。"},
+    {"id": "ch9-q18", "type": "choice", "tags": ["函数", "默认值"],
+     "q": "默认值写成列表（如 def f(items=[])）时，下面说法正确的是？",
+     "options": ["每次调用都会新建一个空列表",
+                 "这个默认列表只在定义函数时创建一次，多次调用会共用它",
+                 "Python 不允许用列表作默认值",
+                 "每次调用前会自动清空列表"], "answer": 1,
+     "explain": "默认值是在定义函数时求值一次的，所以这个列表会被多次调用共用；需要新列表时通常用 None 作默认值，在函数里再创建。"},
+    {"id": "ch9-q19", "type": "choice", "tags": ["函数", "global"],
+     "q": "x = 10，函数 def show(): print(x) 里只读取 x、没有给它赋值。调用 show() 会怎样？",
+     "options": ["打印 10，不用写 global", "必须写 global x 才能读取，否则报错",
+                 "报 NameError", "打印 None"], "answer": 0,
+     "explain": "只有在函数里给名字赋值，Python 才会把它当作局部变量；只是读取时可以到外层去找，不需要 global。"},
+    {"id": "ch9-q20", "type": "choice", "tags": ["函数", "参数"],
+     "q": "def f(a, b): ... 之后调用 f(1, 2, 3)，会怎样？",
+     "options": ["正常执行，多出来的 3 被忽略",
+                 "抛 TypeError，提示多了位置参数",
+                 "自动把 1、2、3 收集进元组",
+                 "报 SyntaxError"], "answer": 1,
+     "explain": "形参只有两个，函数里也没有 *args，多传实参属于参数个数不对，Python 会抛 TypeError。"},
+    {"id": "ch9-q21", "type": "choice", "tags": ["函数", "lambda"],
+     "q": "关于 lambda 函数，下面说法正确的是？",
+     "options": ["函数体是一个表达式，它的值自动作为返回值，不用写 return",
+                 "lambda 里必须写 return",
+                 "lambda 只能接受一个参数",
+                 "lambda 必须先起名字才能使用"], "answer": 0,
+     "explain": "lambda 的格式是 lambda 参数: 表达式，表达式的值就是返回值；它可以有多个参数，也可以直接作为参数传给 filter、sorted 等函数。"},
+    # ---------------- 新增读代码写输出 ----------------
+    {"id": "ch9-o12", "type": "output", "tags": ["函数", "lambda"],
+     "q": "下面这段代码输出什么？",
+     "code": '''def apply(func, x):
+    return func(x)
+
+print(apply(lambda n: n * n, 5))''',
+     "answer": "25",
+     "explain": "lambda 也是函数对象，被当作实参传给 apply；func(x) 调用它，5 * 5 得到 25。"},
+    {"id": "ch9-o13", "type": "output", "tags": ["函数", "不定参数"],
+     "q": "下面这段代码输出什么？",
+     "code": '''def total(*nums):
+    return sum(nums)
+
+print(total(1, 2, 3))
+print(total())''',
+     "answer": "6\n0",
+     "explain": "*nums 把多出来的位置实参收集成元组，sum 对元组求和；什么都不传时得到空元组 ()，sum(()) 为 0。"},
+    {"id": "ch9-o14", "type": "output", "tags": ["函数", "默认值"],
+     "q": "下面这段代码输出什么？",
+     "code": '''def add_item(item, items=[]):
+    items.append(item)
+    return items
+
+print(add_item("a"))
+print(add_item("b"))''',
+     "answer": "['a']\n['a', 'b']",
+     "explain": "默认列表只在定义函数时创建一次，两次调用共用同一个列表：第一次变成 ['a']，第二次再添加 'b' 变成 ['a', 'b']。"},
+    {"id": "ch9-o15", "type": "output", "tags": ["函数", "返回值"],
+     "q": "下面这段代码输出什么？",
+     "code": '''def say_hi():
+    print("hi")
+
+print(say_hi())''',
+     "answer": "hi\nNone",
+     "explain": "函数里的 print('hi') 先输出 hi；函数没有 return，返回值是 None，外层 print 再输出 None。print 只是显示，不等于返回。"},
+    {"id": "ch9-o16", "type": "output", "tags": ["函数", "返回值"],
+     "q": "下面这段代码输出什么？",
+     "code": '''def check(n):
+    if n > 0:
+        return "正"
+    print("非正")
+
+print(check(3))
+print(check(-1))''',
+     "answer": "正\n非正\nNone",
+     "explain": "check(3) 在 if 里 return '正' 并立刻结束函数；check(-1) 执行 print('非正')，但函数没有返回值，得到 None。外层两个 print 分别输出它们的返回值。"},
+    {"id": "ch9-o17", "type": "output", "tags": ["函数", "返回值"],
+     "q": "下面这段代码输出什么？",
+     "code": '''def min_max(nums):
+    return min(nums), max(nums)
+
+low, high = min_max([3, 1, 4])
+print(low, high)''',
+     "answer": "1 4",
+     "explain": "return a, b 返回的是一个元组；调用处用两个变量接住，分别得到最小值和最大值；print 默认用空格分隔，输出 1 4。"},
+    {"id": "ch9-o18", "type": "output", "tags": ["函数", "课后练习"],
+     "q": "下面这段代码输出什么？",
+     "code": '''def favorite_book(title):
+    print(f"One of my favorite books is {title}.")
+
+favorite_book("Alice in Wonderland")''',
+     "answer": "One of my favorite books is Alice in Wonderland.",
+     "explain": "这是 PPT 课后练习 1：形参 title 接收实参 'Alice in Wonderland'，放进 f-string 里打印，句号和空格都照写。"},
+    # ---------------- 新增填空题 ----------------
+    {"id": "ch9-f06", "type": "fill", "tags": ["函数", "关键字参数"],
+     "q": "把 ___ 补完整，用关键字参数调用 describe_pet，打印出 cat: Harry。",
+     "code": '''def describe_pet(animal_type, pet_name):
+    print(f"{animal_type}: {pet_name.title()}")
+
+describe_pet(___="cat", pet_name="harry")''',
+     "answer": "animal_type", "out": "cat: Harry",
+     "explain": "关键字参数的参数名必须和定义时的形参名一致，所以要写 animal_type；只要名字写对，顺序可以和定义时不同。"},
+    {"id": "ch9-f07", "type": "fill", "tags": ["函数", "返回值"],
+     "q": "把 ___ 补完整，让 add 把两数之和送回调用处，最终打印出 7。",
+     "code": '''def add(a, b):
+    ___ a + b
+
+print(add(3, 4))''',
+     "answer": "return", "out": "7",
+     "explain": "return 把后面表达式的值送回调用处；只写 a + b 不会返回结果，函数仍会返回 None。"},
+    {"id": "ch9-f08", "type": "fill", "tags": ["函数", "lambda"],
+     "q": "把 ___ 补完整，让 avg 返回 a、b、c 三个数的平均值。",
+     "code": '''avg = lambda a, b, c: ___
+print(avg(2, 4, 6))''',
+     "answer": "(a + b + c) / 3", "out": "4.0",
+     "explain": "lambda 冒号后面的表达式就是函数体，它的值自动作为返回值；(2 + 4 + 6) / 3 得到 4.0。"},
+    {"id": "ch9-f09", "type": "fill", "tags": ["函数", "不定参数"],
+     "q": "把 ___ 补完整，让 make_pizza 既能接收 size，又能接收任意多个配料。",
+     "code": '''def make_pizza(size, ___toppings):
+    print(size, toppings)
+
+make_pizza(12, "pepperoni", "onion")''',
+     "answer": "*", "out": "12 ('pepperoni', 'onion')",
+     "explain": "固定的普通参数写在前面，*toppings 接收后面所有位置实参并放进一个元组，所以 12 给 size，其余给 toppings。"},
+    {"id": "ch9-f10", "type": "fill", "tags": ["函数", "返回值"],
+     "q": "把 ___ 补完整，让 greet 调用 get_name 拿到全名，打印出 Hello, Jesse Smith。",
+     "code": '''def get_name(first, last):
+    return f"{first} {last}".title()
+
+def greet(first, last):
+    print("Hello, " + ___)
+
+greet("jesse", "smith")''',
+     "answer": "get_name(first, last)", "out": "Hello, Jesse Smith",
+     "explain": "一个函数可以调用另一个函数并使用它的返回值；get_name 返回 title 后的 'Jesse Smith'，再拼到 Hello, 后面。"},
+    {"id": "ch9-f11", "type": "fill", "tags": ["函数", "lambda"],
+     "q": "把 ___ 补完整，用 lambda 按单词长度从短到长排序。",
+     "code": '''words = ["pear", "fig", "banana"]
+print(sorted(words, ___))''',
+     "answer": "key=lambda w: len(w)", "out": "['fig', 'pear', 'banana']",
+     "explain": "sorted 的 key 接收一个函数，用来给每个元素算排序依据；lambda w: len(w) 把单词换成它的长度，3 < 4 < 6。"},
 ]

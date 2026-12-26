@@ -284,4 +284,119 @@ QUESTIONS = [
      "q": "把 ___ 补完整，用解包取出元组里的两个数。",
      "code": "point = (3, 4)\nx, ___ = point\nprint(x + y)", "answer": "y", "out": "7",
      "explain": "解包让 x 得到 3、y 得到 4，x + y = 7。"},
+    # ---------------- 补充选择题 ----------------
+    {"id": "ch6-q11", "type": "choice", "tags": ["元组", "语法"],
+     "q": "下面哪一句定义的是元组？",
+     "options": ["t = 1, 2, 3", "t = [1, 2, 3]", "t = {1, 2, 3}", "t = \"1, 2, 3\""],
+     "answer": 0,
+     "explain": "元组也可以不写圆括号，直接用逗号把多个数据隔开，t = 1, 2, 3 就是元组；"
+                "[ ] 是列表，{ } 是集合，\"1, 2, 3\" 是字符串。"},
+    {"id": "ch6-q12", "type": "choice", "tags": ["元组", "切片"],
+     "q": "t = (1, 2, 3, 4)，t[::-1] 的结果是？",
+     "options": ["(4, 3, 2, 1)", "(1, 2, 3, 4)", "[4, 3, 2, 1]", "报错"], "answer": 0,
+     "explain": "步长为 -1 时从后往前取，元组被倒过来，结果仍然是元组 (4, 3, 2, 1)。"},
+    {"id": "ch6-q13", "type": "choice", "tags": ["元组", "成员"],
+     "q": "t = (\"a\", \"b\", \"c\")，\"b\" in t 的结果是？",
+     "options": ["True", "False", "1", "报错"], "answer": 0,
+     "explain": "in 用来判断元素在不在元组里，\"b\" 在里面，所以结果是 True。"},
+    {"id": "ch6-q14", "type": "choice", "tags": ["元组", "重复"],
+     "q": "t = (1, 2)，t * 2 的结果是？",
+     "options": ["(1, 2, 1, 2)", "(1, 2, 2)", "(2, 4)", "报错"], "answer": 0,
+     "explain": "元组用 * 重复，t * 2 把 (1, 2) 连着重复两遍，结果是 (1, 2, 1, 2)。"},
+    {"id": "ch6-q15", "type": "choice", "tags": ["字符串", "split"],
+     "q": "s = \"红,黄,蓝\"，s.split(\",\") 的结果是？",
+     "options": ["['红', '黄', '蓝']", "['红,黄,蓝']", "('红', '黄', '蓝')", "['红黄蓝']"],
+     "answer": 0,
+     "explain": "split(分隔符) 按指定的逗号把字符串拆开，返回列表 ['红', '黄', '蓝']。"},
+    {"id": "ch6-q16", "type": "choice", "tags": ["元组", "解包"],
+     "q": "遍历由元组组成的列表 pairs = [(\"a\", 1), (\"b\", 2)]，下面哪种写法能一次取出两项？",
+     "options": ["for x, y in pairs:", "for x in y in pairs:", "for (x, y) of pairs:",
+                 "for x, y at pairs:"], "answer": 0,
+     "explain": "对于 “由元组组成的列表”，可以在 for 后面直接写两个变量来解包："
+                "for x, y in pairs:，每轮 x 得到元组第一个元素，y 得到第二个。"},
+    # ---------------- 补充读代码写输出 ----------------
+    {"id": "ch6-o09", "type": "output", "tags": ["元组", "切片"],
+     "q": "下面这段代码输出什么？",
+     "code": "t = (10, 20, 30, 40, 50)\nprint(t[1::2])", "answer": "(20, 40)",
+     "explain": "从下标 1 开始，步长 2 取元素，取到下标 1、3，即 (20, 40)。"},
+    {"id": "ch6-o10", "type": "output", "tags": ["元组", "方法"],
+     "q": "下面这段代码输出什么？",
+     "code": "t = (\"a\", \"b\", \"a\", \"c\")\nprint(\"b\" in t, \"d\" in t)\nprint(t.index(\"a\"))",
+     "answer": "True False\n0",
+     "explain": "in 判断元素是否存在，\"b\" 在、\"d\" 不在；index(\"a\") 返回第一次出现的下标 0。"},
+    {"id": "ch6-o11", "type": "output", "tags": ["元组", "解包"],
+     "q": "下面这段代码输出什么？",
+     "code": "pairs = [(\"松饼\", \"红茶\"), (\"三明治\", \"咖啡\")]\n"
+             "for snack, drink in pairs:\n    print(snack, drink)",
+     "answer": "松饼 红茶\n三明治 咖啡",
+     "explain": "pairs 里每个元素都是二元组，for 每次解包出一个二元组，"
+                "snack 拿到糕点、drink 拿到饮料，再一起打印。"},
+    {"id": "ch6-o12", "type": "output", "tags": ["字符串", "转换"],
+     "q": "下面这段代码输出什么？",
+     "code": "s = \"2024,12,25\"\nparts = s.split(\",\")\nprint(parts)\nprint(tuple(parts))",
+     "answer": "['2024', '12', '25']\n('2024', '12', '25')",
+     "explain": "split(\",\") 按逗号拆成列表；再用 tuple() 把列表转换成元组，"
+                "元素不变，只是外面的括号变成圆括号。"},
+    {"id": "ch6-o13", "type": "output", "tags": ["列表", "统计"],
+     "q": "运动会报名表如下，下面这段代码输出什么？",
+     "code": "signups = [[\"张三\", \"男\", 100, 200],\n"
+             "           [\"李四\", \"女\", 3000],\n"
+             "           [\"王五\", \"男\", 3000, 200, 100],\n"
+             "           [\"赵六\", \"女\", 200]]\n"
+             "print(sum(1 for row in signups if len(row) - 2 >= 2))\n"
+             "print([row[0] for row in signups if row[1] == \"女\"])\n"
+             "print([row[0] for row in signups if 3000 in row])",
+     "answer": "2\n['李四', '赵六']\n['李四', '王五']",
+     "explain": "每个子列表前两项是姓名和性别，后面的都是报名项目。"
+                "len(row) - 2 是报名项目数，张三（2 项）和王五（3 项）符合；"
+                "row[1] == \"女\" 筛出李四、赵六；3000 in row 筛出报了 3000m 的李四、王五。"},
+    {"id": "ch6-o14", "type": "output", "tags": ["元组", "筛选"],
+     "q": "下面这段代码输出什么？",
+     "code": "nums = [1001, 1003, 1009, 1010, 1011]\n"
+             "primes = (2, 3, 5, 7)\n"
+             "result = []\n"
+             "for n in nums:\n"
+             "    ok = True\n"
+             "    for p in primes:\n"
+             "        if n % p == 0:\n"
+             "            ok = False\n"
+             "            break\n"
+             "    if ok:\n"
+             "        result.append(n)\n"
+             "print(result)",
+     "answer": "[1003, 1009]",
+     "explain": "primes 用元组保存 10 以内素数 2、3、5、7。对每个数逐个试除："
+                "1001 能被 7 整除，1010 能被 2 整除，1011 能被 3 整除，"
+                "只有 1003 和 1009 不能被其中任何一个整除。"},
+    # ---------------- 补充填空题 ----------------
+    {"id": "ch6-f07", "type": "fill", "tags": ["元组", "方法"],
+     "q": "把 ___ 补完整，找出 \"c\" 第一次出现的下标。",
+     "code": "t = (\"a\", \"b\", \"c\", \"c\")\nprint(t.___(\"c\"))", "answer": "index",
+     "out": "2",
+     "explain": "index(值) 返回该值第一次出现的下标；\"c\" 第一次出现在下标 2。"},
+    {"id": "ch6-f08", "type": "fill", "tags": ["元组", "成员"],
+     "q": "把 ___ 补完整，判断 5 是否不在元组里。",
+     "code": "t = (1, 2, 3)\nprint(2 in t, 5 ___ t)", "answer": "not in",
+     "out": "True True",
+     "explain": "not in 表示“不在里面”；5 不在 t 里，所以 5 not in t 是 True。"
+                "2 in t 也是 True，两个结果合起来打印 True True。"},
+    {"id": "ch6-f09", "type": "fill", "tags": ["字符串", "split"],
+     "q": "把 ___ 补完整，按逗号拆分这个字符串。",
+     "code": "s = \"红,黄,蓝\"\nprint(s.___(\",\"))", "answer": "split",
+     "out": "['红', '黄', '蓝']",
+     "explain": "split(\",\") 按逗号拆分，得到列表 ['红', '黄', '蓝']。"},
+    {"id": "ch6-f10", "type": "fill", "tags": ["元组", "解包"],
+     "q": "把 ___ 补完整，在 for 里解包每个二元组。",
+     "code": "pairs = [(\"松饼\", \"红茶\"), (\"三明治\", \"咖啡\")]\n"
+             "for snack, ___ in pairs:\n    print(snack, drink)",
+     "answer": "drink", "out": "松饼 红茶\n三明治 咖啡",
+     "explain": "for 后面写两个变量，逐个解包列表里的二元组：snack 拿第一个、"
+                "drink 拿第二个；下面打印时正好用到 drink。"},
+    {"id": "ch6-f11", "type": "fill", "tags": ["字符串", "Homework"],
+     "q": "把 ___ 补完整，找出句子中最长的单词并输出它的长度。",
+     "code": "sentence = \"Python is fun to learn\"\n"
+             "longest = max(sentence.split(), key=___)\n"
+             "print(len(longest))", "answer": "len", "out": "6",
+     "explain": "split() 先把句子拆成单词列表，max(..., key=len) 按长度比较，"
+                "取出最长的 \"Python\"，长度是 6。"},
 ]

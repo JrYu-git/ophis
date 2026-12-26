@@ -541,4 +541,224 @@ QUESTIONS = [
              "    print(f.___())",
      "answer": "read", "out": "hello",
      "explain": "read() 把文件全部内容读成一个字符串。"},
+    {"id": "ch11-q16", "type": "choice", "tags": ["路径", "绝对路径"],
+     "q": "关于绝对路径和相对路径，下列说法正确的是？",
+     "options": ["绝对路径从盘符（或 /）开始描述，相对路径从当前工作目录开始描述",
+                 "绝对路径从当前工作目录开始描述，相对路径从盘符开始描述",
+                 "绝对路径和相对路径都必须写出完整的盘符",
+                 "相对路径不能以 .. 表示上一级目录"],
+     "answer": 0,
+     "explain": "绝对路径从盘符（Windows）或 /（macOS、Linux）开始；"
+                "相对路径从当前工作目录 cwd 开始，.. 表示上一级目录。"},
+    {"id": "ch11-q17", "type": "choice", "tags": ["路径", "目录"],
+     "q": "执行 os.chdir(路径) 的作用是？",
+     "options": ["改变当前工作目录", "返回当前工作目录", "判断路径是不是绝对路径",
+                 "把路径拆成主文件名和扩展名"],
+     "answer": 0,
+     "explain": "os.chdir(路径) 改变当前工作目录；查看当前目录要用 os.getcwd()。"},
+    {"id": "ch11-q18", "type": "choice", "tags": ["文件", "读取"],
+     "q": "对内容为 abcdef 的文本文件，f.read(3) 读取的是什么？",
+     "options": ["前 3 行", "前 3 个字符 abc", "全部 6 个字符", "第 3 个字符 c"],
+     "answer": 1,
+     "explain": "文本模式下 read(n) 最多读前 n 个字符，读完后读写位置也往后移 n。"},
+    {"id": "ch11-q19", "type": "choice", "tags": ["表格", "换行"],
+     "q": "用 csv.writer 写 CSV 文件时，打开文件为什么要加 newline=\"\"？",
+     "options": ["避免每条记录之间多出空行", "自动给每个字段加逗号",
+                 "让中文不乱码", "防止覆盖已经存在的文件"],
+     "answer": 0,
+     "explain": "Windows 下 CSV 写入不加 newline=\"\" 会在记录之间多出空行；"
+                "中文不乱码靠 encoding=\"utf-8\"。"},
+    {"id": "ch11-q20", "type": "choice", "tags": ["表格", "读取"],
+     "q": "用 csv.reader 读 stu.csv，迭代得到的 row 里每个元素是什么类型？",
+     "options": ["全都是字符串", "数字会自动转成 int 或 float",
+                 "第一列是字符串，其余是数字", "每一行是一个字典"],
+     "answer": 0,
+     "explain": "csv.reader 读出的每一行是一个字符串列表，元素不会自动转成数字；"
+                "要计算成绩得分得自己用 int() 转换。"},
+    {"id": "ch11-q21", "type": "choice", "tags": ["异常", "捕获"],
+     "q": "一个 try 后面写了多个 except，发生异常时会执行哪一个？",
+     "options": ["按书写顺序，第一个类型匹配的", "所有类型匹配的都会执行",
+                 "最后一个 except", "所有 except 都会执行"],
+     "answer": 0,
+     "explain": "异常只会交给按书写顺序第一个匹配的 except 处理；"
+                "所以范围大的异常类要往后放。"},
+    {"id": "ch11-q22", "type": "choice", "tags": ["文件", "模式"],
+     "q": "用 open(p, \"w\") 打开一个原本不存在的文件，会怎样？",
+     "options": ["抛出 FileNotFoundError", "新建这个文件，然后从头开始写",
+                 "什么都不发生，返回一个不能写的空对象", "自动复制一个同名文件"],
+     "answer": 1,
+     "explain": "w 模式在文件不存在时会新建文件，存在时会清空原内容再写；"
+                "只有 r 模式打开不存在的文件才会抛 FileNotFoundError。"},
+    {"id": "ch11-o12", "type": "output", "tags": ["文件", "位置"],
+     "q": "下面这段代码输出什么？",
+     "code": "import os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"a.txt\")\n"
+             "with open(p, \"w\", encoding=\"utf-8\") as f:\n"
+             "    f.write(\"abcdef\")\n"
+             "with open(p, encoding=\"utf-8\") as f:\n"
+             "    f.read(2)\n"
+             "    pos = f.tell()\n"
+             "    f.read(2)\n"
+             "    f.seek(pos)\n"
+             "    print(pos)\n"
+             "    print(f.read(3))",
+     "answer": "2\ncde",
+     "explain": "read(2) 后位置在 2，tell() 记下 2；再读 2 个字符到位置 4，"
+                "seek(pos) 回到位置 2，再读 3 个字符得到 cde。"},
+    {"id": "ch11-o13", "type": "output", "tags": ["表格", "读取"],
+     "q": "下面这段代码输出什么？",
+     "code": "import csv, os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"stu.csv\")\n"
+             "with open(p, \"w\", encoding=\"utf-8\", newline=\"\") as f:\n"
+             "    w = csv.writer(f)\n"
+             "    w.writerow([\"姓名\", \"年龄\"])\n"
+             "    w.writerow([\"李明\", \"19\"])\n"
+             "    w.writerow([\"杨柳\", \"18\"])\n"
+             "with open(p, encoding=\"utf-8\", newline=\"\") as f:\n"
+             "    rows = list(csv.reader(f))\n"
+             "print(rows[1])\n"
+             "print(rows[2][1] + \"1\")",
+     "answer": "['李明', '19']\n181",
+     "explain": "csv.reader 每行读成一个列表，元素都是字符串；"
+                "rows[2][1] 是字符串 \"18\"，加 \"1\" 是拼接得到 181，不是 19。"},
+    {"id": "ch11-o14", "type": "output", "tags": ["文件", "统计"],
+     "q": "下面这段代码输出什么？",
+     "code": "import os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"result.txt\")\n"
+             "with open(p, \"w\", encoding=\"utf-8\") as f:\n"
+             "    f.write(\"很满意,满意,很满意,一般,不满意,很满意,满意\")\n"
+             "with open(p, encoding=\"utf-8\") as f:\n"
+             "    text = f.read()\n"
+             "counts = {}\n"
+             "for item in text.split(\",\"):\n"
+             "    counts[item] = counts.get(item, 0) + 1\n"
+             "print(counts[\"很满意\"])\n"
+             "print(counts[\"满意\"])",
+     "answer": "3\n2",
+     "explain": "读出字符串后按逗号 split，再用字典 get 逐项累加，"
+                "“很满意”出现 3 次、“满意”出现 2 次，对应 PPT 的评语统计例子。"},
+    {"id": "ch11-o15", "type": "output", "tags": ["表格", "排序"],
+     "q": "下面这段代码输出什么？",
+     "code": "import csv, os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"scienceQ.csv\")\n"
+             "with open(p, \"w\", encoding=\"utf-8\", newline=\"\") as f:\n"
+             "    w = csv.writer(f)\n"
+             "    w.writerow([\"姓名\", \"数学\", \"物理\", \"化学\"])\n"
+             "    w.writerow([\"张三\", \"80\", \"80\", \"80\"])\n"
+             "    w.writerow([\"李四\", \"90\", \"90\", \"90\"])\n"
+             "    w.writerow([\"王五\", \"85\", \"85\", \"85\"])\n"
+             "rows = []\n"
+             "with open(p, encoding=\"utf-8\", newline=\"\") as f:\n"
+             "    r = csv.reader(f)\n"
+             "    next(r)\n"
+             "    for row in r:\n"
+             "        total = sum(int(x) for x in row[1:])\n"
+             "        rows.append((row[0], total / 3))\n"
+             "rows.sort(key=lambda x: x[1], reverse=True)\n"
+             "for name, avg in rows:\n"
+             "    print(name, avg)",
+     "answer": "李四 90.0\n王五 85.0\n张三 80.0",
+     "explain": "next(r) 跳过表头；每行三科成绩先转 int 求和，除以 3 得平均分，"
+                "再按平均分降序排列，对应 PPT 的 Homework 2。"},
+    {"id": "ch11-o16", "type": "output", "tags": ["文件", "词频"],
+     "q": "下面这段代码输出什么？",
+     "code": "import os, tempfile\n\n"
+             "d = tempfile.mkdtemp()\n"
+             "src = os.path.join(d, \"hamlet.txt\")\n"
+             "dst = os.path.join(d, \"hamlet_词频.txt\")\n"
+             "with open(src, \"w\", encoding=\"utf-8\") as f:\n"
+             "    f.write(\"apple pear apple banana pear apple\")\n"
+             "with open(src, encoding=\"utf-8\") as f:\n"
+             "    words = f.read().split()\n"
+             "counts = {}\n"
+             "for w in words:\n"
+             "    counts[w] = counts.get(w, 0) + 1\n"
+             "top = sorted(counts.items(), key=lambda kv: kv[1], reverse=True)[:2]\n"
+             "with open(dst, \"w\", encoding=\"utf-8\") as f:\n"
+             "    for w, c in top:\n"
+             "        f.write(\"{} {}\\n\".format(w, c))\n"
+             "with open(dst, encoding=\"utf-8\") as f:\n"
+             "    print(f.read(), end=\"\")",
+     "answer": "apple 3\npear 2",
+     "explain": "read().split() 把文本拆成单词，字典统计次数后按次数降序取前 2，"
+                "再写入词频文件并读回，对应 PPT 的 Homework 1。"},
+    {"id": "ch11-o17", "type": "output", "tags": ["文件", "逐行"],
+     "q": "下面这段代码输出什么？",
+     "code": "import os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"a.txt\")\n"
+             "with open(p, \"w\", encoding=\"utf-8\") as f:\n"
+             "    f.write(\"a\\nb\\nc\\n\")\n"
+             "with open(p, encoding=\"utf-8\") as f:\n"
+             "    for i, line in enumerate(f, 1):\n"
+             "        print(i, line.strip())",
+     "answer": "1 a\n2 b\n3 c",
+     "explain": "直接用 for 遍历文件对象，每次拿到一行（保留行尾 \\n），"
+                "enumerate 从 1 编号，strip() 去掉行尾换行后逐行输出。"},
+    {"id": "ch11-f07", "type": "fill", "tags": ["文件", "位置"],
+     "q": "把 ___ 补完整（填方法名），让程序输出读过 2 个字符后的读写位置。",
+     "code": "import os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"a.txt\")\n"
+             "with open(p, \"w\", encoding=\"utf-8\") as f:\n"
+             "    f.write(\"abcdef\")\n"
+             "with open(p, encoding=\"utf-8\") as f:\n"
+             "    f.read(2)\n"
+             "    print(f.___())",
+     "answer": "tell", "out": "2",
+     "explain": "tell() 返回当前读写位置；从 0 开始读 2 个字符后位置就是 2。"},
+    {"id": "ch11-f08", "type": "fill", "tags": ["表格", "读取"],
+     "q": "把 ___ 补完整（填 csv 模块里的函数名），让程序逐行读出 CSV 内容。",
+     "code": "import csv, os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"a.csv\")\n"
+             "with open(p, \"w\", encoding=\"utf-8\", newline=\"\") as f:\n"
+             "    w = csv.writer(f)\n"
+             "    w.writerow([\"姓名\", \"年龄\"])\n"
+             "    w.writerow([\"李明\", \"19\"])\n"
+             "with open(p, encoding=\"utf-8\", newline=\"\") as f:\n"
+             "    for row in csv.___(f):\n"
+             "        print(row[0], row[1])",
+     "answer": "reader", "out": "姓名 年龄\n李明 19",
+     "explain": "csv.reader(f) 返回可迭代对象，每次迭代得到一行（列表）。"},
+    {"id": "ch11-f09", "type": "fill", "tags": ["异常", "文件"],
+     "q": "把 ___ 补完整（填异常类名），让程序在要读的文件不存在时给出提示。",
+     "code": "import os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"nope.txt\")\n"
+             "try:\n"
+             "    with open(p, encoding=\"utf-8\") as f:\n"
+             "        print(f.read())\n"
+             "except ___:\n"
+             "    print(\"先创建文件\")",
+     "answer": ["FileNotFoundError", "OSError", "IOError"], "out": "先创建文件",
+     "explain": "以 r 模式打开不存在的文件抛 FileNotFoundError；它是 OSError 的子类，"
+                "旧教材写的 IOError 在 Python 3 里就是 OSError 的别名。"},
+    {"id": "ch11-f10", "type": "fill", "tags": ["表格", "写入"],
+     "q": "把 ___ 补完整（填 csv.writer 对象的方法名），把张芳这一行写进 CSV。",
+     "code": "import csv, os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"a.csv\")\n"
+             "with open(p, \"w\", encoding=\"utf-8\", newline=\"\") as f:\n"
+             "    w = csv.writer(f)\n"
+             "    w.writerow([\"姓名\", \"年龄\"])\n"
+             "    w.___([\"张芳\", \"20\"])\n"
+             "with open(p, encoding=\"utf-8\", newline=\"\") as f:\n"
+             "    rows = list(csv.reader(f))\n"
+             "print(rows[1][0], rows[1][1])",
+     "answer": "writerow", "out": "张芳 20",
+     "explain": "writerow(列表) 写一行，列表的每个元素作为一个字段；"
+                "一次写多行才用 writerows(嵌套列表)。"},
+    {"id": "ch11-f11", "type": "fill", "tags": ["文件", "自动关闭"],
+     "q": "把 ___ 补完整（填关键字），让缩进块结束后文件自动关闭。",
+     "code": "import os, tempfile\n\n"
+             "p = os.path.join(tempfile.mkdtemp(), \"a.txt\")\n"
+             "___ open(p, \"w\", encoding=\"utf-8\") as f:\n"
+             "    f.write(\"hi\")\n"
+             "print(f.closed)",
+     "answer": "with", "out": "True",
+     "explain": "with open(...) as f: 在缩进块结束时自动调用 close()，"
+                "所以块外 f.closed 是 True，即使块里发生异常也会关闭。"},
+    {"id": "ch11-f12", "type": "fill", "tags": ["路径", "文件名"],
+     "q": "把 ___ 补完整（填 os.path 中的函数名），让程序只输出文件名 data.txt。",
+     "code": "import os\n\n"
+             "print(os.path.___(\"python/data.txt\"))",
+     "answer": "basename", "out": "data.txt",
+     "explain": "os.path.basename(路径) 取路径最后一段，也就是文件名；"
+                "os.path.splitext 则分出主文件名和扩展名。"},
 ]
