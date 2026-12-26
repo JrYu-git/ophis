@@ -1,5 +1,7 @@
 # Ophis · Python 复习
 
+> 下载：[Releases](https://github.com/JrYu-git/ophis/releases)（v1.0.0 附 Windows 压缩包，解压双击 `启动-Windows.bat`）
+
 给学 Python 的同学用的桌面复习程序。按老师 12 章课件（Chapter 2 ~ Chapter 13）整理：
 读要点 → 刷题 → 模拟机考 → 看错题 → 随手试跑代码。
 
